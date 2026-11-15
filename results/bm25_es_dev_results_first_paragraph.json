@@ -33,8 +33,8 @@
     "dev_questions_without_annotations": 2
   },
   "timing_seconds": {
-    "indexing": 12.9,
-    "retrieval": 6.9
+    "indexing": 14.0,
+    "retrieval": 6.2
   },
   "hardware": {
     "gpu": "none (CPU only)",
