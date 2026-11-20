@@ -1,0 +1,3119 @@
+{
+  "experiment": "DocPrompting retriever (released checkpoint) recall on DocPrompting-CoNaLa dev",
+  "paper_recall_at_10": 55.81,
+  "ours_recall_authors_procedure": {
+    "1": 16.54,
+    "5": 42.35,
+    "10": 55.82,
+    "20": 66.7,
+    "50": 81.24,
+    "100": 87.94,
+    "200": 94.94
+  },
+  "ours_recall_repo_convention": {
+    "1": 16.67,
+    "5": 42.6,
+    "10": 56.07,
+    "20": 66.82,
+    "50": 81.12,
+    "100": 87.44,
+    "200": 94.69
+  },
+  "ours_recall_empties_excluded": {
+    "1": 15.83,
+    "5": 42.02,
+    "10": 55.63,
+    "20": 66.49,
+    "50": 80.93,
+    "100": 87.31,
+    "200": 94.64
+  },
+  "normalized_embeddings": {
+    "ours_recall_authors_procedure": {
+      "1": 16.77,
+      "5": 36.25,
+      "10": 46.91,
+      "20": 58.64,
+      "50": 74.56,
+      "100": 84.7,
+      "200": 90.88
+    },
+    "ours_recall_repo_convention": {
+      "1": 16.77,
+      "5": 36.25,
+      "10": 46.91,
+      "20": 59.01,
+      "50": 74.93,
+      "100": 84.83,
+      "200": 90.63
+    },
+    "ours_recall_empties_excluded": {
+      "1": 15.93,
+      "5": 35.61,
+      "10": 46.37,
+      "20": 58.6,
+      "50": 74.68,
+      "100": 84.67,
+      "200": 90.54
+    }
+  },
+  "cross_check_authors_output": {
+    "file": "retrieval_results.json from the authors' data download",
+    "authors_output_recall_at_10": 55.82,
+    "dev_same_top1_pct": 100.0,
+    "dev_same_top10_in_order_pct": 100.0,
+    "dev_top10_overlap_pct": 100.0,
+    "all_same_top1_pct": 100.0,
+    "all_same_top10_in_order_pct": 100.0,
+    "all_top10_overlap_pct": 100.0,
+    "largest_top_score_difference": 8e-05
+  },
+  "settings": {
+    "model": "neulab/docprompting-codet5-python-doc-retriever",
+    "model_revision": "5d546757de07391fe953dbdfe69f690a59a4e65e",
+    "embedding": "mean of encoder outputs over tokens, not normalized",
+    "search": "inner product, exact, top 200",
+    "max_tokens": 512,
+    "document_text": "first_paragraph",
+    "query_text": "nl",
+    "torch": "2.8.0+cpu",
+    "transformers": "4.57.3"
+  },
+  "data": {
+    "repo": "neulab/docprompting-conala",
+    "repo_revision": "48df7abf0f64f9279b4ee04386272eb9dc89ef89",
+    "train": 2135,
+    "dev": 201,
+    "test": 543,
+    "documents_searched": 30755,
+    "dev_questions_without_annotations": 2,
+    "dev_questions_sharing_a_question_id": 8,
+    "authors_data_zip_sha256": "9d2b7fa5ac68b4ff1e2b3b95b4007c18cc3db06e43c41dfd072e254047d1dd1a"
+  },
+  "timing_seconds": {
+    "embedding": 1003.5,
+    "retrieval": 1.0
+  },
+  "hardware": {
+    "gpu": "none (CPU only)",
+    "cpu_count": 8,
+    "platform": "Windows-10-10.0.26200-SP0"
+  },
+  "predictions_top10": [
+    {
+      "question_id": "13078751-34",
+      "top10": [
+        "pandas.reference.api.pandas.core.groupby.dataframegroupby.count",
+        "pandas.reference.api.pandas.core.groupby.dataframegroupby.size",
+        "pandas.reference.api.pandas.core.groupby.dataframegroupby.aggregate",
+        "pandas.reference.api.pandas.dataframe.groupby",
+        "pandas.reference.api.pandas.core.groupby.groupby.get_group",
+        "pandas.reference.api.pandas.core.groupby.groupby.sum",
+        "pandas.reference.api.pandas.core.groupby.dataframegroupby.value_counts",
+        "pandas.reference.api.pandas.core.groupby.dataframegroupby.nunique",
+        "pandas.reference.api.pandas.core.groupby.dataframegroupby.rank",
+        "pandas.reference.api.pandas.core.groupby.dataframegroupby.transform"
+      ]
+    },
+    {
+      "question_id": "11840111-76",
+      "top10": [
+        "python.library.stdtypes#dict.items",
+        "python.library.stdtypes#dict.values",
+        "python.library.operator#operator.itemgetter",
+        "python.library.functions#dict",
+        "python.library.collections#collections.Counter",
+        "python.library.functools#functools.reduce",
+        "python.library.stdtypes#dict",
+        "python.library.functions#zip",
+        "python.library.functions#list",
+        "python.library.stdtypes#dict.setdefault"
+      ]
+    },
+    {
+      "question_id": "17438906-51",
+      "top10": [
+        "torch.sparse#torch.sparse.sum",
+        "python.library.functions#sum",
+        "pandas.reference.api.pandas.core.groupby.groupby.sum",
+        "numpy.reference.generated.numpy.ndarray.sum",
+        "numpy.reference.generated.numpy.matrix.sum",
+        "pandas.reference.api.pandas.dataframe.sum",
+        "pandas.reference.api.pandas.dataframe.add",
+        "numpy.reference.generated.numpy.sum",
+        "numpy.reference.generated.numpy.ufunc.reduce",
+        "pandas.reference.api.pandas.dataframe.apply"
+      ]
+    },
+    {
+      "question_id": "21833383-37",
+      "top10": [
+        "python.library.stdtypes#dict.items",
+        "python.library.stdtypes#dict.keys",
+        "python.library.stdtypes#str.lower",
+        "python.library.stdtypes#dict.values",
+        "python.library.functions#dict",
+        "python.library.collections#collections.OrderedDict",
+        "python.library.functions#list",
+        "python.library.functions#sorted",
+        "python.library.functions#iter",
+        "python.library.stdtypes#dict"
+      ]
+    },
+    {
+      "question_id": "22963263-45",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.set_index",
+        "python.library.stdtypes#memoryview.tolist",
+        "pandas.reference.api.pandas.dataframe.transpose",
+        "pandas.reference.api.pandas.index.map",
+        "pandas.reference.api.pandas.dataframe.append",
+        "pandas.reference.api.pandas.index.insert",
+        "numpy.reference.generated.numpy.isin",
+        "pandas.reference.api.pandas.dataframe.fillna",
+        "pandas.reference.api.pandas.index.tolist",
+        "pandas.reference.api.pandas.index.astype"
+      ]
+    },
+    {
+      "question_id": "2553354-9",
+      "top10": [
+        "python.library.stdtypes#dict.items",
+        "python.library.contextvars#contextvars.Context.items",
+        "python.library.stdtypes#dict.keys",
+        "python.library.contextvars#contextvars.Context.values",
+        "python.library.operator#operator.itemgetter",
+        "python.library.contextvars#contextvars.Context.keys",
+        "python.library.stdtypes#dict",
+        "python.library.functions#dict",
+        "python.library.functions#vars",
+        "python.library.stdtypes#dict.values"
+      ]
+    },
+    {
+      "question_id": "12772057-25",
+      "top10": [
+        "python.library.time#time.strftime",
+        "python.library.datetime#datetime.datetime.strptime",
+        "python.library.time#time.strptime",
+        "python.library.datetime#datetime.date.strftime",
+        "python.library.datetime#datetime.datetime.strftime",
+        "python.library.datetime#datetime.time.strftime",
+        "python.library.datetime#datetime.date.isoformat",
+        "python.library.time#time.gmtime",
+        "python.library.datetime#datetime.datetime.fromisoformat",
+        "python.library.datetime#datetime.date.fromisoformat"
+      ]
+    },
+    {
+      "question_id": "3411025-33",
+      "top10": [
+        "python.library.operator#operator.itemgetter",
+        "python.library.functions#sorted",
+        "python.library.stdtypes#dict.items",
+        "python.library.stdtypes#dict.values",
+        "python.library.collections#collections.OrderedDict",
+        "python.library.collections#collections.Counter",
+        "python.library.collections#collections.Counter.most_common",
+        "python.library.collections#collections.Counter.elements",
+        "python.library.stdtypes#dict.keys",
+        "python.library.itertools#itertools.groupby"
+      ]
+    },
+    {
+      "question_id": "3411025-3",
+      "top10": [
+        "python.library.operator#operator.itemgetter",
+        "python.library.stdtypes#dict.items",
+        "python.library.stdtypes#dict.values",
+        "python.library.collections#collections.Counter.most_common",
+        "python.library.functions#sorted",
+        "python.library.functions#max",
+        "python.library.functions#list",
+        "python.library.stdtypes#dict.keys",
+        "python.library.heapq#heapq.nlargest",
+        "python.library.itertools#itertools.groupby"
+      ]
+    },
+    {
+      "question_id": "16874598-40",
+      "top10": [
+        "python.library.hashlib#hashlib.shake.hexdigest",
+        "python.library.hashlib#hashlib.hash.hexdigest",
+        "python.library.hashlib#hashlib.hash.digest",
+        "python.library.binascii#binascii.crc32",
+        "python.library.os#os.open",
+        "python.library.hashlib#hashlib.shake.digest",
+        "python.library.hmac#hmac.new",
+        "python.library.hashlib#hashlib.hash.update",
+        "python.library.os#os.read",
+        "python.library.hmac#hmac.digest"
+      ]
+    },
+    {
+      "question_id": "3108042-55",
+      "top10": [
+        "python.library.operator#operator.itemgetter",
+        "python.library.collections#collections.Counter",
+        "python.library.collections#collections.Counter.elements",
+        "python.library.functions#max",
+        "python.library.collections#collections.Counter.most_common",
+        "python.library.stdtypes#dict.values",
+        "python.library.stdtypes#str.count",
+        "python.library.stdtypes#dict.items",
+        "python.library.itertools#itertools.count",
+        "django.ref.models.querysets#django.db.models.Max"
+      ]
+    },
+    {
+      "question_id": "18493677-21",
+      "top10": [
+        "python.library.re#re.findall",
+        "python.library.re#re.search",
+        "python.library.re#re.Pattern.search",
+        "python.library.re#re.Match.groups",
+        "python.library.re#re.compile",
+        "python.library.re#re.Match.group",
+        "python.library.re#re.finditer",
+        "python.library.re#re.Match.start",
+        "python.library.re#re.Match.end",
+        "python.library.re#re.match"
+      ]
+    },
+    {
+      "question_id": "1516795-1",
+      "top10": [
+        "python.library.logging#logging.Filter.filter",
+        "python.library.logging#logging.Handler.filter",
+        "python.library.functions#filter",
+        "django.ref.contrib.admin.index#django.contrib.admin.ModelAdmin.exclude",
+        "python.library.functions#all",
+        "python.library.logging#logging.Logger.filter",
+        "django.ref.contrib.admin.index#django.contrib.admin.ModelAdmin.get_queryset",
+        "django.ref.models.class#django.db.models.Model.objects",
+        "django.ref.models.expressions#django.db.models.Expression.filterable",
+        "django.ref.contrib.admin.index#django.contrib.admin.ModelAdmin.get_search_results"
+      ]
+    },
+    {
+      "question_id": "3724551-76",
+      "top10": [
+        "python.library.operator#operator.itemgetter",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.stdtypes#set",
+        "python.library.functions#set",
+        "python.library.stdtypes#frozenset.isdisjoint",
+        "python.library.stdtypes#frozenset.remove",
+        "python.library.stdtypes#frozenset.difference",
+        "python.library.itertools#itertools.chain",
+        "python.library.collections#collections.Counter",
+        "python.library.itertools#itertools.dropwhile"
+      ]
+    },
+    {
+      "question_id": "3724551-76",
+      "top10": [
+        "python.library.stdtypes#set",
+        "python.library.functions#set",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.stdtypes#frozenset",
+        "python.library.stdtypes#frozenset.isdisjoint",
+        "python.library.stdtypes#frozenset.intersection",
+        "python.library.stdtypes#frozenset.union",
+        "python.library.stdtypes#frozenset.difference",
+        "python.library.stdtypes#str.count",
+        "python.library.collections#collections.Counter"
+      ]
+    },
+    {
+      "question_id": "19602931-66",
+      "top10": [
+        "python.library.urllib.request#urllib.request.urlretrieve",
+        "python.library.urllib.request#urllib.request.URLopener.retrieve",
+        "python.library.urllib.request#urllib.request.urlopen",
+        "python.library.urllib.robotparser#urllib.robotparser.RobotFileParser.read",
+        "python.library.urllib.request#urllib.request.URLopener.open",
+        "python.library.urllib.request#urllib.request.install_opener",
+        "python.library.urllib.request#urllib.request.pathname2url",
+        "python.library.http.client#http.client.HTTPResponse.getheader",
+        "python.library.urllib.request#urllib.request.Request.add_header",
+        "python.library.os#os.read"
+      ]
+    },
+    {
+      "question_id": "9550867-20",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.pivot",
+        "pandas.reference.api.pandas.dataframe.pivot_table",
+        "pandas.reference.api.pandas.pivot_table",
+        "pandas.reference.api.pandas.pivot",
+        "pandas.reference.api.pandas.dataframe.set_index",
+        "pandas.reference.api.pandas.core.groupby.dataframegroupby.transform",
+        "pandas.reference.api.pandas.index.groupby",
+        "pandas.reference.api.pandas.dataframe.melt",
+        "pandas.reference.api.pandas.dataframe.groupby",
+        "pandas.reference.api.pandas.melt"
+      ]
+    },
+    {
+      "question_id": "9427163-45",
+      "top10": [
+        "python.library.stdtypes#dict.items",
+        "python.library.collections#collections.Counter",
+        "python.library.stdtypes#set",
+        "python.library.functions#set",
+        "python.library.operator#operator.itemgetter",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.stdtypes#dict.values",
+        "python.library.collections#collections.Counter.elements",
+        "python.library.stdtypes#frozenset.difference_update",
+        "python.library.functions#dict"
+      ]
+    },
+    {
+      "question_id": "28667684-80",
+      "top10": [
+        "python.library.urllib.parse#urllib.parse.urlencode",
+        "python.library.urllib.request#urllib.request.urlopen",
+        "python.library.urllib.request#urllib.request.pathname2url",
+        "python.library.urllib.request#urllib.request.URLopener.retrieve",
+        "python.library.urllib.robotparser#urllib.robotparser.RobotFileParser.read",
+        "python.library.urllib.parse#urllib.parse.urllib.parse.SplitResult.geturl",
+        "python.library.urllib.robotparser#urllib.robotparser.RobotFileParser.set_url",
+        "python.library.urllib.request#urllib.request.Request.method",
+        "python.library.http.client#http.client.HTTPResponse.getheader",
+        "python.library.urllib.request#urllib.request.Request.add_header"
+      ]
+    },
+    {
+      "question_id": "23351183-55",
+      "top10": [
+        "python.library.logging#logging.Filter.filter",
+        "python.library.logging#logging.Handler.filter",
+        "django.ref.models.class#django.db.models.Model.objects",
+        "python.library.functions#all",
+        "django.ref.contrib.admin.index#django.contrib.admin.ModelAdmin.get_queryset",
+        "python.library.functions#filter",
+        "django.ref.models.querysets#django.db.models.Count.distinct",
+        "django.ref.contrib.admin.index#django.contrib.admin.ModelAdmin.get_search_results",
+        "django.ref.contrib.admin.index#django.contrib.admin.ModelAdmin.exclude",
+        "django.ref.models.fields#django.db.models.Field.to_python"
+      ]
+    },
+    {
+      "question_id": "23531030-8",
+      "top10": [
+        "django.topics.auth.default#django.contrib.auth.authenticate",
+        "django.ref.contrib.auth#django.contrib.auth.backends.ModelBackend.authenticate",
+        "django.ref.contrib.auth#django.contrib.auth.models.User.get_username",
+        "werkzeug.datastructures.index#werkzeug.datastructures.Headers.get",
+        "python.library.contextvars#contextvars.Context.get",
+        "django.ref.contrib.auth#django.contrib.auth.models.User.is_authenticated",
+        "django.ref.request-response#django.http.HttpRequest.POST",
+        "python.library.http.client#http.client.HTTPResponse",
+        "django.ref.request-response#django.http.HttpRequest.user",
+        "python.library.stdtypes#dict.get"
+      ]
+    },
+    {
+      "question_id": "11760095-62",
+      "top10": [
+        "python.library.struct#struct.unpack",
+        "python.library.stdtypes#bytearray.fromhex",
+        "python.library.stdtypes#bytes.fromhex",
+        "python.library.struct#struct.unpack_from",
+        "python.library.functions#bin",
+        "python.library.binascii#binascii.hexlify",
+        "python.library.binascii#binascii.unhexlify",
+        "python.library.stdtypes#int.from_bytes",
+        "python.library.struct#struct.iter_unpack",
+        "python.library.functions#bytes"
+      ]
+    },
+    {
+      "question_id": "11760095-48",
+      "top10": [
+        "numpy.reference.generated.numpy.fromfile",
+        "numpy.reference.generated.numpy.array",
+        "numpy.reference.generated.numpy.unpackbits",
+        "python.library.array#array.array.tolist",
+        "python.library.functions#bin",
+        "python.library.struct#struct.unpack",
+        "numpy.reference.generated.numpy.record.astype",
+        "numpy.reference.generated.numpy.frombuffer",
+        "numpy.reference.generated.numpy.loadtxt",
+        "numpy.reference.generated.numpy.record.tolist"
+      ]
+    },
+    {
+      "question_id": "10373660-65",
+      "top10": [
+        "pandas.reference.api.pandas.core.groupby.groupby.apply",
+        "pandas.reference.api.pandas.dataframe.groupby",
+        "pandas.reference.api.pandas.core.groupby.groupby.get_group",
+        "pandas.reference.api.pandas.core.groupby.dataframegroupby.transform",
+        "pandas.reference.api.pandas.dataframe.apply",
+        "pandas.reference.api.pandas.core.groupby.groupby.sum",
+        "pandas.reference.api.pandas.core.groupby.groupby.head",
+        "pandas.reference.api.pandas.index.groupby",
+        "pandas.reference.api.pandas.dataframe.applymap",
+        "pandas.reference.api.pandas.series.groupby"
+      ]
+    },
+    {
+      "question_id": "764235-66",
+      "top10": [
+        "python.library.stdtypes#dict.items",
+        "python.library.stdtypes#str.lower",
+        "python.library.stdtypes#dict.keys",
+        "python.library.functions#dict",
+        "python.library.operator#operator.itemgetter",
+        "python.library.collections#collections.OrderedDict",
+        "python.library.stdtypes#dict",
+        "python.library.functions#sorted",
+        "python.library.stdtypes#dict.fromkeys",
+        "python.library.stdtypes#str.upper"
+      ]
+    },
+    {
+      "question_id": "764235-57",
+      "top10": [
+        "python.library.stdtypes#dict.items",
+        "python.library.stdtypes#str.lower",
+        "python.library.stdtypes#dict.keys",
+        "python.library.operator#operator.itemgetter",
+        "python.library.functions#dict",
+        "python.library.stdtypes#str.upper",
+        "python.library.collections#collections.OrderedDict",
+        "python.library.functions#sorted",
+        "python.library.stdtypes#dict",
+        "python.library.stdtypes#str.islower"
+      ]
+    },
+    {
+      "question_id": "764235-84",
+      "top10": [
+        "python.library.stdtypes#dict.items",
+        "python.library.operator#operator.itemgetter",
+        "python.library.stdtypes#str.lower",
+        "python.library.functions#dict",
+        "python.library.stdtypes#str.upper",
+        "python.library.stdtypes#dict.keys",
+        "python.library.urllib.parse#urllib.parse.parse_qs",
+        "python.library.functions#sorted",
+        "python.library.stdtypes#dict",
+        "python.library.stdtypes#str.translate"
+      ]
+    },
+    {
+      "question_id": "432842-98",
+      "top10": [
+        "python.library.operator#operator.xor",
+        "numpy.reference.generated.numpy.bitwise_xor",
+        "numpy.reference.generated.numpy.bitwise_and",
+        "python.library.operator#operator.__xor__",
+        "python.library.operator#operator.__and__",
+        "numpy.reference.generated.numpy.logical_xor",
+        "python.library.operator#operator.and_",
+        "numpy.reference.generated.numpy.logical_and",
+        "numpy.reference.generated.numpy.bitwise_or",
+        "python.library.operator#operator.or_"
+      ]
+    },
+    {
+      "question_id": "432842-64",
+      "top10": [
+        "python.library.operator#operator.xor",
+        "numpy.reference.generated.numpy.bitwise_xor",
+        "numpy.reference.generated.numpy.bitwise_and",
+        "python.library.operator#operator.__xor__",
+        "python.library.operator#operator.__and__",
+        "numpy.reference.generated.numpy.logical_xor",
+        "python.library.operator#operator.and_",
+        "numpy.reference.generated.numpy.logical_and",
+        "numpy.reference.generated.numpy.bitwise_or",
+        "python.library.operator#operator.or_"
+      ]
+    },
+    {
+      "question_id": "432842-23",
+      "top10": [
+        "python.library.operator#operator.xor",
+        "numpy.reference.generated.numpy.bitwise_xor",
+        "numpy.reference.generated.numpy.bitwise_and",
+        "python.library.operator#operator.__xor__",
+        "python.library.operator#operator.__and__",
+        "numpy.reference.generated.numpy.logical_xor",
+        "python.library.operator#operator.and_",
+        "numpy.reference.generated.numpy.logical_and",
+        "numpy.reference.generated.numpy.bitwise_or",
+        "python.library.operator#operator.or_"
+      ]
+    },
+    {
+      "question_id": "432842-18",
+      "top10": [
+        "numpy.reference.generated.numpy.bitwise_and",
+        "numpy.reference.generated.numpy.bitwise_xor",
+        "python.library.operator#operator.xor",
+        "numpy.reference.generated.numpy.bitwise_or",
+        "numpy.reference.generated.numpy.logical_and",
+        "numpy.reference.generated.numpy.logical_xor",
+        "python.library.operator#operator.__xor__",
+        "python.library.operator#operator.and_",
+        "python.library.operator#operator.__and__",
+        "numpy.reference.generated.numpy.logical_or"
+      ]
+    },
+    {
+      "question_id": "9561243-18",
+      "top10": [
+        "python.library.logging#logging.Filter.filter",
+        "python.library.logging#logging.Handler.filter",
+        "django.ref.models.class#django.db.models.Model.objects",
+        "python.library.functions#all",
+        "django.ref.contrib.auth#django.contrib.auth.models.User.is_authenticated",
+        "django.topics.auth.customizing#django.contrib.auth.models.AbstractBaseUser.is_authenticated",
+        "python.library.venv#venv.create",
+        "django.topics.auth.customizing#django.contrib.auth.models.CustomUser.is_active",
+        "python.library.email.compat32-message#email.message.Message.get_all",
+        "numpy.reference.generated.numpy.isin"
+      ]
+    },
+    {
+      "question_id": "546321-38",
+      "top10": [
+        "python.library.datetime#datetime.date.today",
+        "python.library.datetime#datetime.date.toordinal",
+        "python.library.datetime#datetime.date.fromordinal",
+        "python.library.datetime#datetime.datetime.today",
+        "python.library.datetime#datetime.datetime.date",
+        "python.library.datetime#datetime.date.isoweekday",
+        "python.library.calendar#calendar.Calendar.monthdayscalendar",
+        "python.library.datetime#datetime.date.fromisocalendar",
+        "python.library.calendar#calendar.Calendar.itermonthdays",
+        "python.library.time#time.strftime"
+      ]
+    },
+    {
+      "question_id": "546321-69",
+      "top10": [
+        "python.library.datetime#datetime.date.today",
+        "python.library.datetime#datetime.date.toordinal",
+        "python.library.datetime#datetime.date.fromordinal",
+        "python.library.calendar#calendar.Calendar.monthdayscalendar",
+        "python.library.datetime#datetime.datetime.date",
+        "python.library.datetime#datetime.date.fromisocalendar",
+        "python.library.calendar#calendar.Calendar.itermonthdays",
+        "python.library.time#time.strftime",
+        "python.library.datetime#datetime.datetime.fromisocalendar",
+        "python.library.calendar#calendar.Calendar.monthdays2calendar"
+      ]
+    },
+    {
+      "question_id": "3034014-76",
+      "top10": [
+        "python.library.itertools#itertools.product",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.functions#zip",
+        "python.library.itertools#itertools.combinations",
+        "python.library.functools#functools.reduce",
+        "python.library.itertools#itertools.zip_longest",
+        "python.library.itertools#itertools.chain",
+        "python.library.itertools#itertools.permutations",
+        "python.library.functions#map",
+        "python.library.math#math.prod"
+      ]
+    },
+    {
+      "question_id": "1186789-17",
+      "top10": [
+        "python.library.subprocess#subprocess.check_call",
+        "python.library.subprocess#subprocess.call",
+        "python.library.os#os.execv",
+        "python.library.subprocess#subprocess.check_output",
+        "python.library.os#os.execl",
+        "python.library.os#os.execvp",
+        "python.library.os#os.execve",
+        "python.library.os#os.system",
+        "python.library.subprocess#subprocess.Popen.communicate",
+        "python.library.subprocess#subprocess.Popen"
+      ]
+    },
+    {
+      "question_id": "12224778-99",
+      "top10": [
+        "numpy.reference.generated.numpy.isin",
+        "pandas.reference.api.pandas.index.isin",
+        "pandas.reference.api.pandas.dataframe.isin",
+        "pandas.reference.api.pandas.series.isin",
+        "pandas.reference.api.pandas.dataframe.filter",
+        "pandas.reference.api.pandas.index.where",
+        "pandas.reference.api.pandas.dataframe.bfill",
+        "pandas.reference.api.pandas.dataframe.where",
+        "pandas.reference.api.pandas.series.dropna",
+        "pandas.reference.api.pandas.dataframe.notnull"
+      ]
+    },
+    {
+      "question_id": "10586778-60",
+      "top10": [
+        "python.library.functions#isinstance",
+        "python.library.functions#bool",
+        "python.library.re#re.findall",
+        "python.library.stdtypes#str.isnumeric",
+        "python.library.functions#any",
+        "python.library.itertools#itertools.filterfalse",
+        "python.library.operator#operator.eq",
+        "python.library.operator#operator.is_",
+        "python.library.operator#operator.contains",
+        "python.library.stdtypes#str.startswith"
+      ]
+    },
+    {
+      "question_id": "4618373-40",
+      "top10": [
+        "python.library.urllib.request#urllib.request.urlopen",
+        "python.library.urllib.robotparser#urllib.robotparser.RobotFileParser.read",
+        "python.library.stdtypes#dict.get",
+        "python.library.urllib.request#urllib.request.URLopener.retrieve",
+        "python.library.urllib.request#urllib.request.Request.get_header",
+        "python.library.http.client#http.client.HTTPResponse.getheader",
+        "werkzeug.datastructures.index#werkzeug.datastructures.Headers.get",
+        "python.library.urllib.request#urllib.request.install_opener",
+        "python.library.webbrowser#webbrowser.get",
+        "python.library.urllib.request#urllib.request.URLopener.open"
+      ]
+    },
+    {
+      "question_id": "32838802-21",
+      "top10": [
+        "numpy.reference.generated.numpy.reshape",
+        "numpy.reference.generated.numpy.record.astype",
+        "numpy.reference.generated.numpy.ndarray.reshape",
+        "numpy.reference.generated.numpy.ndarray.astype",
+        "skimage.api.skimage.io#skimage.io.imread",
+        "numpy.reference.generated.numpy.matrix.reshape",
+        "numpy.reference.generated.numpy.asarray",
+        "numpy.reference.generated.numpy.loadtxt",
+        "numpy.reference.generated.numpy.record.ravel",
+        "numpy.reference.generated.numpy.record.reshape"
+      ]
+    },
+    {
+      "question_id": "8009176-56",
+      "top10": [
+        "python.library.tkinter#tkinter.Tk",
+        "matplotlib.backend_tools_api#matplotlib.backend_tools.ToolBase.destroy",
+        "python.library.struct#struct.pack",
+        "python.library.inspect#inspect.Signature.bind",
+        "skimage.api.skimage.measure#skimage.measure.label",
+        "python.library.tkinter.ttk#tkinter.ttk.Style.layout",
+        "python.library.tkinter.tix#tkinter.tix.Tk",
+        "python.library.tkinter.ttk#tkinter.ttk.Style.configure",
+        "python.library.dialog#tkinter.commondialog.Dialog.show",
+        "python.library.tkinter.ttk#tkinter.ttk.Treeview.focus"
+      ]
+    },
+    {
+      "question_id": "10624937-25",
+      "top10": [
+        "python.library.time#time.strftime",
+        "python.library.datetime#datetime.datetime.strftime",
+        "python.library.time#time.gmtime",
+        "python.library.datetime#datetime.date.strftime",
+        "python.library.datetime#datetime.datetime.strptime",
+        "python.library.time#time.strptime",
+        "python.library.time#time.time",
+        "python.library.time#time.mktime",
+        "python.library.datetime#datetime.time.strftime",
+        "python.library.datetime#datetime.datetime.replace"
+      ]
+    },
+    {
+      "question_id": "33711985-27",
+      "top10": [
+        "numpy.reference.generated.numpy.concatenate",
+        "numpy.reference.generated.numpy.hstack",
+        "numpy.reference.generated.numpy.stack",
+        "numpy.reference.generated.numpy.vstack",
+        "numpy.reference.generated.numpy.split",
+        "python.library.array#array.array.tolist",
+        "numpy.reference.generated.numpy.ravel",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.stdtypes#memoryview.tolist",
+        "python.library.functions#zip"
+      ]
+    },
+    {
+      "question_id": "2406700-79",
+      "top10": [
+        "python.library.unicodedata#unicodedata.category",
+        "python.library.functions#chr",
+        "python.library.stdtypes#str.encode",
+        "python.library.functions#ascii",
+        "pygame.ref.freetype#pygame.freetype.Font.ucs4",
+        "python.library.functions#ord",
+        "matplotlib._as_gen.matplotlib.axes.axes.set_yticklabels",
+        "matplotlib.text_api#matplotlib.text.Text.set_text",
+        "matplotlib._as_gen.matplotlib.axes.axes.set_xticklabels",
+        "python.library.stdtypes#str.isalpha"
+      ]
+    },
+    {
+      "question_id": "3608411-24",
+      "top10": [
+        "python.library.os#os.listdir",
+        "python.library.os#os.scandir",
+        "python.library.os#os.walk",
+        "python.library.msilib#msilib.Directory.glob",
+        "python.library.stdtypes#str.endswith",
+        "python.library.glob#glob.glob",
+        "python.library.os.path#os.path.isfile",
+        "python.library.os.path#os.path.isdir",
+        "python.library.pathlib#pathlib.Path.glob",
+        "python.library.os.path#os.path.splitext"
+      ]
+    },
+    {
+      "question_id": "843277-82",
+      "top10": [
+        "python.library.functions#getattr",
+        "python.library.exceptions#NameError",
+        "python.library.functions#hasattr",
+        "python.library.functions#locals",
+        "python.library.functions#globals",
+        "python.library.inspect#inspect.getclosurevars",
+        "python.library.functions#exec",
+        "python.library.functions#vars",
+        "python.library.contextvars#contextvars.ContextVar.get",
+        "python.library.functions#dir"
+      ]
+    },
+    {
+      "question_id": "843277-28",
+      "top10": [
+        "python.library.functions#globals",
+        "python.library.functions#getattr",
+        "python.library.functions#hasattr",
+        "python.library.functions#locals",
+        "python.library.exceptions#NameError",
+        "python.library.inspect#inspect.getclosurevars",
+        "python.library.functions#vars",
+        "python.library.contextvars#contextvars.ContextVar.get",
+        "python.library.functions#exec",
+        "python.library.functions#dir"
+      ]
+    },
+    {
+      "question_id": "843277-2",
+      "top10": [
+        "python.library.functions#getattr",
+        "python.library.exceptions#NameError",
+        "python.library.functions#locals",
+        "python.library.functions#globals",
+        "python.library.functions#hasattr",
+        "python.library.contextvars#contextvars.ContextVar.get",
+        "python.library.functions#exec",
+        "python.library.inspect#inspect.getclosurevars",
+        "python.library.os.path#os.path.expandvars",
+        "python.library.functions#vars"
+      ]
+    },
+    {
+      "question_id": "843277-2",
+      "top10": [
+        "python.library.functions#getattr",
+        "python.library.functions#globals",
+        "python.library.functions#hasattr",
+        "python.library.exceptions#NameError",
+        "python.library.functions#locals",
+        "python.library.functions#vars",
+        "python.library.inspect#inspect.getclosurevars",
+        "python.library.contextvars#contextvars.ContextVar.get",
+        "python.library.functions#exec",
+        "python.library.functions#__import__"
+      ]
+    },
+    {
+      "question_id": "2231663-1",
+      "top10": [
+        "python.library.operator#operator.itemgetter",
+        "python.library.functions#zip",
+        "python.library.itertools#itertools.zip_longest",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.functools#functools.reduce",
+        "python.library.itertools#itertools.groupby",
+        "python.library.itertools#itertools.product",
+        "python.library.functions#iter",
+        "python.library.itertools#itertools.chain",
+        "python.library.itertools#itertools.repeat"
+      ]
+    },
+    {
+      "question_id": "118516-73",
+      "top10": [
+        "python.library.urllib.request#open",
+        "python.library.csv#csv.excel",
+        "pandas.reference.api.pandas.read_excel",
+        "django.ref.files.file#django.core.files.File.file",
+        "django.ref.files.file#django.core.files.File",
+        "python.library.csv#csv.csvwriter.writerow",
+        "django.ref.files.file#django.core.files.File.close",
+        "django.ref.files.file#django.core.files.File.save",
+        "pandas.reference.api.pandas.excelfile.parse",
+        "python.library.os#os.read"
+      ]
+    },
+    {
+      "question_id": "14262654-99",
+      "top10": [
+        "numpy.reference.random.generated.numpy.random.rand",
+        "numpy.reference.generated.numpy.kron",
+        "numpy.reference.random.generated.numpy.random.generator.permutation",
+        "numpy.reference.generated.numpy.hstack",
+        "numpy.reference.random.generated.numpy.random.permutation",
+        "numpy.reference.generated.numpy.vstack",
+        "numpy.reference.random.generated.numpy.random.randomstate.rand",
+        "numpy.reference.generated.numpy.matrix.reshape",
+        "numpy.reference.generated.numpy.reshape",
+        "numpy.reference.random.generated.numpy.random.randomstate.permutation"
+      ]
+    },
+    {
+      "question_id": "14262654-92",
+      "top10": [
+        "numpy.reference.generated.numpy.vstack",
+        "numpy.reference.generated.numpy.hstack",
+        "numpy.reference.generated.numpy.repeat",
+        "numpy.reference.random.generated.numpy.random.rand",
+        "numpy.reference.generated.numpy.matrix.repeat",
+        "numpy.reference.generated.numpy.kron",
+        "numpy.reference.random.generated.numpy.random.generator.permutation",
+        "numpy.reference.random.generated.numpy.random.permutation",
+        "numpy.reference.random.generated.numpy.random.randomstate.rand",
+        "numpy.reference.random.generated.numpy.random.uniform"
+      ]
+    },
+    {
+      "question_id": "28207743-2",
+      "top10": [
+        "python.library.stdtypes#str.join",
+        "python.library.re#re.split",
+        "torch.generated.torch.split#torch.split",
+        "python.library.stdtypes#str.split",
+        "python.library.re#re.findall",
+        "python.library.stdtypes#bytearray.join",
+        "python.library.stdtypes#str.strip",
+        "python.library.stdtypes#bytearray.split",
+        "python.library.stdtypes#str.partition",
+        "python.library.stdtypes#bytearray.partition"
+      ]
+    },
+    {
+      "question_id": "28207743-2",
+      "top10": [
+        "torch.generated.torch.split#torch.split",
+        "numpy.reference.generated.numpy.record.astype",
+        "python.library.functions#int",
+        "python.library.array#array.array.tolist",
+        "python.library.struct#struct.unpack",
+        "python.library.stdtypes#str.isdigit",
+        "python.library.ast#ast.literal_eval",
+        "python.library.stdtypes#float.fromhex",
+        "numpy.reference.generated.numpy.fromfile",
+        "python.library.stdtypes#memoryview.tolist"
+      ]
+    },
+    {
+      "question_id": "4131123-37",
+      "top10": [
+        "python.library.stdtypes#str.upper",
+        "python.library.stdtypes#str.join",
+        "python.library.stdtypes#str.translate",
+        "python.library.stdtypes#bytearray.join",
+        "python.library.stdtypes#str.isalpha",
+        "python.library.functions#chr",
+        "python.library.functions#ord",
+        "python.library.re#re.Match.group",
+        "python.library.collections#collections.Counter.most_common",
+        "python.library.stdtypes#str.lower"
+      ]
+    },
+    {
+      "question_id": "3376534-57",
+      "top10": [
+        "python.library.os#os.execv",
+        "python.library.os#os.fork",
+        "python.library.os#os.execl",
+        "python.library.os#os.execvp",
+        "python.library.exceptions#SystemExit",
+        "python.library.os#os.kill",
+        "python.library.os#os.system",
+        "python.library.os#os._exit",
+        "python.library.subprocess#subprocess.Popen.kill",
+        "python.library.subprocess#subprocess.check_call"
+      ]
+    },
+    {
+      "question_id": "14571103-97",
+      "top10": [
+        "python.library.re#re.findall",
+        "python.library.re#re.Match.groups",
+        "python.library.re#re.search",
+        "python.library.re#re.finditer",
+        "python.library.re#re.Pattern.search",
+        "python.library.re#re.split",
+        "tensorflow.group",
+        "python.library.re#re.Match.group",
+        "python.library.re#re.compile",
+        "python.library.re#re.match"
+      ]
+    },
+    {
+      "question_id": "1027714-50",
+      "top10": [
+        "python.library.os#os.execv",
+        "python.library.os#os.execl",
+        "python.library.os#os.execve",
+        "python.library.os#os.execle",
+        "python.library.functions#compile",
+        "python.library.os#os.execvp",
+        "python.library.os#os.execlpe",
+        "python.library.functions#exec",
+        "python.library.sys#sys.executable",
+        "python.library.os#os.execvpe"
+      ]
+    },
+    {
+      "question_id": "27868020-50",
+      "top10": [
+        "numpy.reference.generated.numpy.isin",
+        "pandas.reference.api.pandas.dataframe.isin",
+        "pandas.reference.api.pandas.index.isin",
+        "pandas.reference.api.pandas.dataframe.sum",
+        "pandas.reference.api.pandas.series.isin",
+        "pandas.reference.api.pandas.dataframe.notnull",
+        "pandas.reference.api.pandas.dataframe.isnull",
+        "pandas.reference.api.pandas.dataframe.count",
+        "pandas.reference.api.pandas.core.groupby.dataframegroupby.count",
+        "pandas.reference.api.pandas.core.groupby.groupby.sum"
+      ]
+    },
+    {
+      "question_id": "12345387-21",
+      "top10": [
+        "python.library.stdtypes#str.find",
+        "python.library.logging#logging.Handler.filter",
+        "python.library.email.compat32-message#email.message.Message.get_all",
+        "django.ref.models.class#django.db.models.Model.objects",
+        "python.library.mailbox#mailbox.Mailbox.get",
+        "python.library.email.message#email.message.EmailMessage.get_all",
+        "python.library.stdtypes#bytearray.find",
+        "django.ref.models.querysets#django.db.models.Count.distinct",
+        "python.library.functions#filter",
+        "python.library.sqlite3#sqlite3.Cursor.executemany"
+      ]
+    },
+    {
+      "question_id": "19863964-8",
+      "top10": [
+        "numpy.reference.generated.numpy.einsum",
+        "numpy.reference.generated.numpy.sqrt",
+        "numpy.reference.generated.numpy.linalg.norm",
+        "numpy.reference.generated.numpy.vdot",
+        "numpy.reference.generated.numpy.linalg.det",
+        "torch.linalg#torch.linalg.norm",
+        "numpy.reference.generated.numpy.matrix.sum",
+        "numpy.reference.generated.numpy.prod",
+        "numpy.reference.generated.numpy.linalg.eig",
+        "numpy.reference.generated.numpy.linalg.eigvals"
+      ]
+    },
+    {
+      "question_id": "6494508-48",
+      "top10": [
+        "python.library.operator#operator.itemgetter",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.collections#collections.Counter",
+        "python.library.functions#sorted",
+        "python.library.itertools#itertools.groupby",
+        "python.library.stdtypes#set",
+        "torch.generated.torch.unique#torch.unique",
+        "tensorflow.unique",
+        "python.library.functions#set",
+        "numpy.reference.generated.numpy.unique"
+      ]
+    },
+    {
+      "question_id": "444591-34",
+      "top10": [
+        "python.library.struct#struct.unpack",
+        "python.library.stdtypes#bytearray.fromhex",
+        "python.library.functions#ord",
+        "python.library.stdtypes#int.from_bytes",
+        "python.library.struct#struct.unpack_from",
+        "python.library.stdtypes#bytes.fromhex",
+        "python.library.stdtypes#bytearray.decode",
+        "python.library.stdtypes#bytes.decode",
+        "python.library.struct#struct.iter_unpack",
+        "python.library.binascii#binascii.unhexlify"
+      ]
+    },
+    {
+      "question_id": "41727442-65",
+      "top10": [
+        "python.library.functions#list",
+        "python.library.functions#zip",
+        "numpy.reference.generated.numpy.meshgrid",
+        "python.library.array#array.array",
+        "numpy.reference.generated.numpy.matrix.all",
+        "python.library.math#math.dist",
+        "python.library.functions#range",
+        "django.ref.contrib.gis.geos#django.contrib.gis.geos.Point",
+        "numpy.reference.generated.numpy.ndarray.tolist",
+        "skimage.api.skimage.draw#skimage.draw.rectangle"
+      ]
+    },
+    {
+      "question_id": "6407780-2",
+      "top10": [
+        "python.library.json#json.loads",
+        "python.library.stdtypes#dict.items",
+        "python.library.json#json.load",
+        "python.library.json#json.JSONDecoder.raw_decode",
+        "python.library.json#json.JSONDecoder.decode",
+        "python.library.stdtypes#str.find",
+        "pandas.reference.api.pandas.dataframe.get",
+        "python.library.operator#operator.itemgetter",
+        "flask.api.index#flask.json.loads",
+        "python.library.urllib.parse#urllib.parse.parse_qs"
+      ]
+    },
+    {
+      "question_id": "4302027-94",
+      "top10": [
+        "python.library.webbrowser#webbrowser.open",
+        "python.library.webbrowser#webbrowser.open_new",
+        "python.library.urllib.request#urllib.request.urlretrieve",
+        "python.library.webbrowser#webbrowser.controller.open",
+        "python.library.urllib.request#urllib.request.URLopener.open",
+        "python.library.urllib.request#urllib.request.urlopen",
+        "python.library.urllib.request#urllib.request.URLopener.retrieve",
+        "python.library.webbrowser#webbrowser.get",
+        "python.library.urllib.request#urllib.request.install_opener",
+        "python.library.urllib.request#urllib.request.pathname2url"
+      ]
+    },
+    {
+      "question_id": "22093471-66",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.subtract",
+        "pandas.reference.api.pandas.dataframe.sub",
+        "pandas.reference.api.pandas.dataframe.apply",
+        "pandas.reference.api.pandas.dataframe.astype",
+        "pandas.reference.api.pandas.dataframe.fillna",
+        "pandas.reference.api.pandas.series.dropna",
+        "pandas.reference.api.pandas.dataframe.mod",
+        "pandas.reference.api.pandas.dataframe.add",
+        "pandas.reference.api.pandas.series.apply",
+        "pandas.reference.api.pandas.dataframe.rsub"
+      ]
+    },
+    {
+      "question_id": "39998424-26",
+      "top10": [
+        "python.library.os#os.unlink",
+        "python.library.os#os.remove",
+        "python.library.os#os.rmdir",
+        "python.library.shutil#shutil.copyfileobj",
+        "python.library.os#os.open",
+        "python.library.shutil#shutil.copyfile",
+        "python.library.shutil#shutil.rmtree",
+        "python.library.io#io.IOBase.seek",
+        "django.ref.files.file#django.core.files.File.close",
+        "django.ref.files.file#django.core.files.File"
+      ]
+    },
+    {
+      "question_id": "8306171-4",
+      "top10": [
+        "python.library.functions#locals",
+        "python.library.functions#globals",
+        "python.library.functions#vars",
+        "python.library.inspect#inspect.getclosurevars",
+        "python.library.symtable#symtable.Function.get_locals",
+        "python.library.stdtypes#dict.update",
+        "python.library.functions#getattr",
+        "python.library.symtable#symtable.Function.get_globals",
+        "python.library.inspect#inspect.getgeneratorlocals",
+        "python.library.pickle#object.__getstate__"
+      ]
+    },
+    {
+      "question_id": "17690738-39",
+      "top10": [
+        "pandas.reference.api.pandas.to_datetime",
+        "pandas.reference.api.pandas.dataframe.astype",
+        "pandas.reference.api.pandas.dataframe.apply",
+        "pandas.reference.api.pandas.series.apply",
+        "pandas.reference.api.pandas.index.astype",
+        "pandas.reference.api.pandas.dataframe.applymap",
+        "pandas.reference.api.pandas.dataframe.set_index",
+        "pandas.reference.api.pandas.series.dropna",
+        "pandas.reference.api.pandas.series.astype",
+        "pandas.reference.api.pandas.datetimeindex.to_pydatetime"
+      ]
+    },
+    {
+      "question_id": "7999935-36",
+      "top10": [
+        "python.library.time#time.strftime",
+        "python.library.time#time.strptime",
+        "python.library.time#time.gmtime",
+        "python.library.datetime#datetime.datetime.strftime",
+        "python.library.datetime#datetime.date.strftime",
+        "python.library.datetime#datetime.datetime.strptime",
+        "python.library.time#time.time",
+        "python.library.time#time.mktime",
+        "python.library.datetime#datetime.date.isoformat",
+        "python.library.datetime#datetime.time.strftime"
+      ]
+    },
+    {
+      "question_id": "17604837-13",
+      "top10": [
+        "python.library.stdtypes#dict.items",
+        "python.library.operator#operator.itemgetter",
+        "python.library.stdtypes#dict",
+        "python.library.functions#dict",
+        "python.library.stdtypes#dict.values",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.stdtypes#dict.keys",
+        "python.library.functions#list",
+        "python.library.functions#zip",
+        "python.library.stdtypes#dict.setdefault"
+      ]
+    },
+    {
+      "question_id": "8380389-66",
+      "top10": [
+        "python.library.time#time.strftime",
+        "python.library.datetime#datetime.date.today",
+        "python.library.datetime#datetime.datetime.date",
+        "python.library.time#time.strptime",
+        "python.library.datetime#datetime.date.toordinal",
+        "python.library.datetime#datetime.date.strftime",
+        "python.library.datetime#datetime.datetime.strftime",
+        "python.library.datetime#datetime.date.fromisocalendar",
+        "python.library.datetime#datetime.datetime.strptime",
+        "python.library.datetime#datetime.datetime.fromisocalendar"
+      ]
+    },
+    {
+      "question_id": "4135344-11",
+      "top10": [
+        "django.ref.files.file#django.core.files.File.file",
+        "python.library.os#os.write",
+        "django.ref.files.file#django.core.files.File",
+        "python.library.urllib.request#open",
+        "pygame.ref.midi#pygame.midi.Output.write",
+        "python.library.email.generator#email.generator.Generator.write",
+        "django.ref.files.file#django.core.files.File.close",
+        "python.library.shutil#shutil.copyfile",
+        "python.library.os#os.read",
+        "python.library.io#io.RawIOBase.write"
+      ]
+    },
+    {
+      "question_id": "12476452-40",
+      "top10": [
+        "python.library.http.client#http.client.HTTPResponse",
+        "python.library.http.client#http.client.HTTPResponse.status",
+        "django.ref.request-response#django.http.HttpResponse.status_code",
+        "django.ref.request-response#django.http.HttpResponseNotModified",
+        "django.ref.request-response#django.http.HttpResponseForbidden",
+        "django.ref.request-response#django.http.HttpResponseRedirect",
+        "werkzeug.datastructures.index#werkzeug.datastructures.Headers.get",
+        "django.ref.request-response#django.http.HttpResponseNotFound",
+        "django.ref.request-response#django.http.HttpResponse.__init__",
+        "python.library.os#os.abort"
+      ]
+    },
+    {
+      "question_id": "23638638-89",
+      "top10": [
+        "python.library.math#math.floor",
+        "python.library.functions#float",
+        "numpy.reference.arrays.scalars#numpy.number",
+        "numpy.reference.generated.numpy.clip",
+        "numpy.reference.generated.numpy.linspace",
+        "torch.generated.torch.floor#torch.floor",
+        "numpy.reference.generated.numpy.floor",
+        "numpy.reference.generated.numpy.arange",
+        "numpy.reference.random.generated.numpy.random.generator.uniform",
+        "numpy.reference.generated.numpy.array"
+      ]
+    },
+    {
+      "question_id": "37878946-16",
+      "top10": [
+        "numpy.reference.generated.numpy.indices",
+        "numpy.reference.generated.numpy.record.ravel",
+        "numpy.reference.generated.numpy.reshape",
+        "numpy.reference.generated.numpy.vstack",
+        "numpy.reference.generated.numpy.record.view",
+        "numpy.reference.generated.numpy.ravel",
+        "numpy.reference.generated.numpy.record.reshape",
+        "numpy.reference.generated.numpy.arange",
+        "numpy.reference.generated.numpy.argwhere",
+        "numpy.reference.generated.numpy.zeros"
+      ]
+    },
+    {
+      "question_id": "3460161-42",
+      "top10": [
+        "python.library.operator#operator.itemgetter",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.itertools#itertools.chain",
+        "python.library.itertools#itertools.groupby",
+        "python.library.functions#zip",
+        "python.library.itertools#itertools.cycle",
+        "python.library.itertools#itertools.zip_longest",
+        "python.library.stdtypes#set",
+        "python.library.functions#set",
+        "python.library.itertools#itertools.dropwhile"
+      ]
+    },
+    {
+      "question_id": "10839719-92",
+      "top10": [
+        "matplotlib._as_gen.matplotlib.axes.axes.set_xticklabels",
+        "matplotlib._as_gen.matplotlib.axes.axes.set_yticklabels",
+        "matplotlib._as_gen.matplotlib.gridspec.gridspecbase#matplotlib.gridspec.GridSpecBase.subplots",
+        "matplotlib._as_gen.matplotlib.axis.axis.set_ticklabels",
+        "matplotlib.figure_api#matplotlib.figure.Figure.subplots",
+        "matplotlib._as_gen.mpl_toolkits.mplot3d.axes3d.axes3d#mpl_toolkits.mplot3d.axes3d.Axes3D.set_zticklabels",
+        "matplotlib.figure_api#matplotlib.figure.Figure.gca",
+        "matplotlib._as_gen.matplotlib.axis.axis.set_ticks",
+        "matplotlib._as_gen.matplotlib.axis.axis.set_major_formatter",
+        "matplotlib.figure_api#matplotlib.figure.Figure.clf"
+      ]
+    },
+    {
+      "question_id": "4906977-8",
+      "top10": [
+        "python.library.os#os.getenv",
+        "python.library.os.path#os.path.expandvars",
+        "python.library.contextvars#contextvars.Context.get",
+        "python.library.contextvars#contextvars.ContextVar.get",
+        "python.library.pkgutil#pkgutil.get_data",
+        "python.library.os#os.putenv",
+        "python.library.os#os.execv",
+        "python.library.stdtypes#dict.get",
+        "python.library.os.path#os.path.expanduser",
+        "python.library.os#os.access"
+      ]
+    },
+    {
+      "question_id": "4906977-57",
+      "top10": [
+        "python.library.os.path#os.path.expanduser",
+        "python.library.os#os.getenv",
+        "python.library.posix#posix.environ",
+        "python.library.os#os.environ",
+        "python.library.pathlib#pathlib.Path.expanduser",
+        "python.library.os.path#os.path.expandvars",
+        "python.library.pathlib#pathlib.Path.home",
+        "python.library.os#os.get_exec_path",
+        "python.library.os#os.execv",
+        "python.library.os#os.putenv"
+      ]
+    },
+    {
+      "question_id": "27175400-13",
+      "top10": [
+        "numpy.reference.generated.numpy.argwhere",
+        "numpy.reference.generated.numpy.nonzero",
+        "numpy.reference.generated.numpy.in1d",
+        "numpy.reference.generated.numpy.where",
+        "numpy.reference.generated.numpy.any",
+        "numpy.reference.generated.numpy.searchsorted",
+        "numpy.reference.generated.numpy.ndarray.nonzero",
+        "numpy.reference.generated.numpy.flatnonzero",
+        "numpy.reference.generated.numpy.all",
+        "numpy.reference.generated.numpy.indices"
+      ]
+    },
+    {
+      "question_id": "27175400-85",
+      "top10": [
+        "python.library.array#array.array.index",
+        "numpy.reference.generated.numpy.indices",
+        "python.library.functions#enumerate",
+        "numpy.reference.generated.numpy.searchsorted",
+        "python.library.operator#operator.__index__",
+        "python.library.collections#collections.deque.index",
+        "python.library.operator#operator.indexOf",
+        "python.library.operator#operator.index",
+        "numpy.reference.generated.numpy.in1d",
+        "numpy.reference.generated.numpy.ndarray.searchsorted"
+      ]
+    },
+    {
+      "question_id": "38231591-22",
+      "top10": [
+        "pandas.reference.api.pandas.series.str.split",
+        "pandas.reference.api.pandas.dataframe.set_index",
+        "pandas.reference.api.pandas.dataframe.applymap",
+        "pandas.reference.api.pandas.dataframe.apply",
+        "pandas.reference.api.pandas.dataframe.stack",
+        "pandas.reference.api.pandas.series.apply",
+        "pandas.reference.api.pandas.dataframe.from_dict",
+        "pandas.reference.api.pandas.dataframe.transpose",
+        "pandas.reference.api.pandas.dataframe.drop_duplicates",
+        "pandas.reference.api.pandas.dataframe.to_dict"
+      ]
+    },
+    {
+      "question_id": "30009948-74",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.reorder_levels",
+        "python.library.operator#operator.itemgetter",
+        "pandas.reference.api.pandas.index.argsort",
+        "pandas.reference.api.pandas.series.sort_index",
+        "pandas.reference.api.pandas.dataframe.sort_values",
+        "torch.generated.torch.argsort#torch.argsort",
+        "pandas.reference.api.pandas.index.sort_values",
+        "pandas.reference.api.pandas.dataframe.sort_index",
+        "pandas.reference.api.pandas.dataframe.set_index",
+        "pandas.reference.api.pandas.series.argsort"
+      ]
+    },
+    {
+      "question_id": "19267591-38",
+      "top10": [
+        "python.library.subprocess#subprocess.check_call",
+        "python.library.subprocess#subprocess.check_output",
+        "python.library.subprocess#subprocess.Popen.communicate",
+        "python.library.os#os.popen",
+        "python.library.os#os.system",
+        "python.library.subprocess#subprocess.call",
+        "python.library.subprocess#subprocess.Popen",
+        "python.library.os#os.execv",
+        "numpy.reference.generated.numpy.distutils.exec_command.exec_command",
+        "python.library.os#os.execl"
+      ]
+    },
+    {
+      "question_id": "2051744-10",
+      "top10": [
+        "python.library.math#math.sin",
+        "numpy.reference.generated.numpy.cos",
+        "matplotlib.projections_api#matplotlib.projections.polar.PolarAxes.set_ylim",
+        "matplotlib.figure_api#matplotlib.figure.SubFigure.gca",
+        "matplotlib.figure_api#matplotlib.figure.Figure.gca",
+        "python.library.cmath#cmath.sin",
+        "matplotlib.figure_api#matplotlib.figure.FigureBase.gca",
+        "numpy.reference.generated.numpy.sin",
+        "matplotlib._as_gen.matplotlib.axes.axes.set_ylim",
+        "matplotlib._as_gen.matplotlib.axes.axes.invert_xaxis"
+      ]
+    },
+    {
+      "question_id": "2051744-44",
+      "top10": [
+        "matplotlib._as_gen.matplotlib.axes.axes.invert_yaxis",
+        "matplotlib.figure_api#matplotlib.figure.Figure.gca",
+        "matplotlib.figure_api#matplotlib.figure.SubFigure.gca",
+        "matplotlib._as_gen.matplotlib.axes.axes.set_ylim",
+        "matplotlib.figure_api#matplotlib.figure.FigureBase.gca",
+        "matplotlib._as_gen.matplotlib.axes.axes.invert_xaxis",
+        "matplotlib.axis_api#matplotlib.axis.Axis",
+        "matplotlib._as_gen.matplotlib.axes.axes.get_yaxis",
+        "matplotlib.projections_api#matplotlib.projections.polar.PolarAxes.set_ylim",
+        "matplotlib._as_gen.matplotlib.axes.axes.get_ylim"
+      ]
+    },
+    {
+      "question_id": "674509-57",
+      "top10": [
+        "python.library.stdtypes#dict.items",
+        "python.library.operator#operator.itemgetter",
+        "python.library.stdtypes#dict.values",
+        "python.library.collections#collections.OrderedDict",
+        "python.library.functions#sorted",
+        "python.library.stdtypes#dict.keys",
+        "python.library.functions#list",
+        "python.library.functions#dict",
+        "python.library.functions#iter",
+        "python.library.collections#collections.Counter.elements"
+      ]
+    },
+    {
+      "question_id": "2798627-16",
+      "top10": [
+        "python.library.io#io.IOBase.readlines",
+        "python.library.os#os.read",
+        "python.library.urllib.request#open",
+        "python.library.codecs#codecs.StreamReader.readlines",
+        "python.library.io#io.IOBase.seek",
+        "python.library.io#io.IOBase.readline",
+        "python.library.io#io.TextIOBase.read",
+        "python.library.functions#open",
+        "python.library.io#io.RawIOBase.read",
+        "python.library.os#os.open"
+      ]
+    },
+    {
+      "question_id": "14104778-7",
+      "top10": [
+        "python.library.os#os.chmod",
+        "python.library.os#os.fchmod",
+        "python.library.os#os.access",
+        "python.library.os#os.umask",
+        "python.library.os#os.lchmod",
+        "python.library.os#os.open",
+        "python.library.os#os.fchown",
+        "python.library.os#os.mkdir",
+        "python.library.shutil#shutil.copymode",
+        "python.library.os#os.stat"
+      ]
+    },
+    {
+      "question_id": "21562986-78",
+      "top10": [
+        "numpy.reference.generated.numpy.einsum",
+        "numpy.reference.generated.numpy.prod",
+        "numpy.reference.generated.numpy.sum",
+        "numpy.reference.generated.numpy.dot",
+        "numpy.reference.generated.numpy.kron",
+        "numpy.reference.generated.numpy.matrix.sum",
+        "numpy.reference.generated.numpy.tensordot",
+        "numpy.reference.generated.numpy.ndarray.sum",
+        "numpy.reference.generated.numpy.ufunc.reduce",
+        "numpy.reference.generated.numpy.multiply"
+      ]
+    },
+    {
+      "question_id": "20347766-10",
+      "top10": [
+        "python.library.csv#csv.csvwriter.writerow",
+        "python.library.csv#csv.csvwriter.writerows",
+        "python.library.csv#csv.DictWriter.writeheader",
+        "python.library.csv#csv.writer",
+        "python.library.csv#csv.DictWriter",
+        "python.library.email.generator#email.generator.Generator.write",
+        "pandas.reference.api.pandas.series.to_csv",
+        "python.library.os#os.write",
+        "python.library.csv#csv.DictReader",
+        "python.library.operator#operator.__setitem__"
+      ]
+    },
+    {
+      "question_id": "8134602-90",
+      "top10": [
+        "python.library.sqlite3#sqlite3.Cursor.execute",
+        "python.library.msilib#msilib.View.Execute",
+        "python.library.sqlite3#sqlite3.Connection.execute",
+        "python.library.sqlite3#sqlite3.Cursor.executescript",
+        "python.library.sqlite3#sqlite3.Connection.executescript",
+        "python.library.sqlite3#sqlite3.Cursor.executemany",
+        "python.library.sqlite3#sqlite3.Connection.executemany",
+        "python.library.msilib#msilib.CAB.commit",
+        "python.library.sqlite3#sqlite3.Connection.commit",
+        "python.library.sqlite3#sqlite3.Cursor.connection"
+      ]
+    },
+    {
+      "question_id": "42353686-21",
+      "top10": [
+        "python.library.operator#operator.itemgetter",
+        "python.library.stdtypes#str.lower",
+        "python.library.stdtypes#dict.items",
+        "python.library.stdtypes#str.startswith",
+        "python.library.stdtypes#str.islower",
+        "python.library.functions#any",
+        "python.library.stdtypes#dict.keys",
+        "python.library.stdtypes#str.isdigit",
+        "python.library.functions#sorted",
+        "python.library.stdtypes#dict.values"
+      ]
+    },
+    {
+      "question_id": "29370211-89",
+      "top10": [
+        "pandas.reference.api.pandas.series.dropna",
+        "pandas.reference.api.pandas.dataframe.apply",
+        "pandas.reference.api.pandas.series.apply",
+        "pandas.reference.api.pandas.dataframe.agg",
+        "pandas.reference.api.pandas.dataframe.groupby",
+        "pandas.reference.api.pandas.dataframe.sum",
+        "pandas.reference.api.pandas.dataframe.stack",
+        "pandas.reference.api.pandas.core.groupby.groupby.apply",
+        "pandas.reference.api.pandas.dataframe.applymap",
+        "pandas.reference.api.pandas.series.groupby"
+      ]
+    },
+    {
+      "question_id": "2850966-83",
+      "top10": [
+        "python.library.functions#getattr",
+        "python.library.functions#hasattr",
+        "python.library.contextvars#contextvars.ContextVar.get",
+        "python.library.stdtypes#str.find",
+        "python.library.contextvars#contextvars.Context.get",
+        "python.library.operator#operator.__getitem__",
+        "python.library.operator#operator.attrgetter",
+        "python.library.functions#vars",
+        "python.library.operator#operator.getitem",
+        "python.library.functions#property"
+      ]
+    },
+    {
+      "question_id": "3939361-45",
+      "top10": [
+        "python.library.stdtypes#str.rsplit",
+        "python.library.stdtypes#str.join",
+        "python.library.stdtypes#str.translate",
+        "python.library.stdtypes#str.replace",
+        "python.library.re#re.Match.group",
+        "python.library.stdtypes#bytearray.join",
+        "python.library.re#re.sub",
+        "python.library.stdtypes#str.strip",
+        "python.library.stdtypes#str.rstrip",
+        "python.library.stdtypes#str.lstrip"
+      ]
+    },
+    {
+      "question_id": "3939361-16",
+      "top10": [
+        "python.library.stdtypes#str.translate",
+        "python.library.re#re.sub",
+        "python.library.stdtypes#str.join",
+        "python.library.stdtypes#str.rsplit",
+        "python.library.stdtypes#str.replace",
+        "python.library.re#re.Match.group",
+        "torch.generated.torch.sub#torch.sub",
+        "python.library.stdtypes#bytearray.join",
+        "python.library.stdtypes#str.strip",
+        "python.library.stdtypes#str.lstrip"
+      ]
+    },
+    {
+      "question_id": "10822635-77",
+      "top10": [
+        "django.ref.models.querysets#django.db.models.Count.distinct",
+        "django.ref.models.querysets#django.db.models.Sum.distinct",
+        "django.ref.models.querysets#django.db.models.Count",
+        "django.ref.models.querysets#django.db.models.Avg.distinct",
+        "python.library.stdtypes#str.count",
+        "python.library.tkinter.ttk#tkinter.ttk.Treeview.column",
+        "python.library.sqlite3#sqlite3.Cursor.executemany",
+        "python.library.functions#all",
+        "python.library.msilib#msilib.CAB.commit",
+        "python.library.operator#operator.countOf"
+      ]
+    },
+    {
+      "question_id": "1883980-4",
+      "top10": [
+        "python.library.stdtypes#str.rfind",
+        "python.library.re#re.Match.end",
+        "python.library.re#re.Match.start",
+        "python.library.operator#operator.indexOf",
+        "python.library.stdtypes#bytearray.rfind",
+        "python.library.stdtypes#str.rindex",
+        "python.library.stdtypes#bytes.rfind",
+        "python.library.stdtypes#str.find",
+        "python.library.stdtypes#str.rsplit",
+        "python.library.re#re.search"
+      ]
+    },
+    {
+      "question_id": "20512297-60",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.merge",
+        "pandas.reference.api.pandas.series.dropna",
+        "pandas.reference.api.pandas.dataframe.join",
+        "pandas.reference.api.pandas.merge",
+        "pandas.reference.api.pandas.dataframe.combine",
+        "pandas.reference.api.pandas.concat",
+        "pandas.reference.api.pandas.series.apply",
+        "pandas.reference.api.pandas.dataframe.bfill",
+        "pandas.reference.api.pandas.series.drop",
+        "pandas.reference.api.pandas.dataframe.apply"
+      ]
+    },
+    {
+      "question_id": "20733827-49",
+      "top10": [
+        "python.library.random#random.Random",
+        "python.library.random#random.randint",
+        "python.library.random#random.random",
+        "python.library.random#random.seed",
+        "python.library.random#random.shuffle",
+        "python.library.math#math.floor",
+        "python.library.random#random.choice",
+        "python.library.functions#range",
+        "python.library.random#random.uniform",
+        "python.library.random#random.randrange"
+      ]
+    },
+    {
+      "question_id": "9495262-53",
+      "top10": [
+        "python.library.stdtypes#dict",
+        "python.library.operator#operator.__setitem__",
+        "python.library.stdtypes#dict.setdefault",
+        "python.library.functions#dict",
+        "python.library.collections#collections.defaultdict",
+        "python.library.stdtypes#dict.update",
+        "python.library.operator#operator.setitem",
+        "numpy.reference.generated.numpy.append",
+        "python.library.functions#vars",
+        "python.library.operator#operator.__delitem__"
+      ]
+    },
+    {
+      "question_id": "38426168-57",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.isin",
+        "numpy.reference.generated.numpy.isin",
+        "pandas.reference.api.pandas.series.isin",
+        "pandas.reference.api.pandas.index.isin",
+        "pandas.reference.api.pandas.series.dropna",
+        "pandas.reference.api.pandas.dataframe.notnull",
+        "python.library.functions#any",
+        "pandas.reference.api.pandas.series.apply",
+        "pandas.reference.api.pandas.dataframe.drop_duplicates",
+        "pandas.reference.api.pandas.dataframe.bfill"
+      ]
+    },
+    {
+      "question_id": "14043934-77",
+      "top10": [
+        "python.library.time#time.strftime",
+        "python.library.time#time.gmtime",
+        "python.library.time#time.mktime",
+        "python.library.time#time.time",
+        "python.library.time#time.strptime",
+        "python.library.datetime#datetime.timedelta.total_seconds",
+        "python.library.datetime#datetime.time.replace",
+        "pandas.reference.api.pandas.timedelta.total_seconds",
+        "python.library.datetime#datetime.datetime.now",
+        "python.library.datetime#datetime.datetime.fromordinal"
+      ]
+    },
+    {
+      "question_id": "14043934-78",
+      "top10": [
+        "python.library.time#time.gmtime",
+        "python.library.time#time.strftime",
+        "python.library.time#time.time",
+        "python.library.time#time.mktime",
+        "python.library.time#time.strptime",
+        "python.library.datetime#datetime.time.replace",
+        "python.library.datetime#datetime.datetime.fromordinal",
+        "python.library.datetime#datetime.datetime.strptime",
+        "python.library.datetime#datetime.datetime.fromtimestamp",
+        "python.library.datetime#datetime.datetime.replace"
+      ]
+    },
+    {
+      "question_id": "29360607-46",
+      "top10": [
+        "python.library.stdtypes#str.join",
+        "python.library.stdtypes#bytearray.join",
+        "python.library.hashlib#hashlib.hash.hexdigest",
+        "python.library.hashlib#hashlib.shake.hexdigest",
+        "torch.generated.torch.unique#torch.unique",
+        "python.library.stdtypes#bytes.join",
+        "torch.tensors#torch.Tensor.unique",
+        "tensorflow.unique",
+        "python.library.uuid#uuid.uuid4",
+        "python.library.msilib#msilib.UuidCreate"
+      ]
+    },
+    {
+      "question_id": "29360607-46",
+      "top10": [
+        "python.library.stdtypes#set",
+        "python.library.functions#set",
+        "python.library.stdtypes#frozenset.isdisjoint",
+        "python.library.stdtypes#frozenset.difference",
+        "python.library.stdtypes#frozenset.intersection",
+        "python.library.stdtypes#frozenset.union",
+        "python.library.stdtypes#frozenset.difference_update",
+        "python.library.stdtypes#frozenset",
+        "python.library.stdtypes#frozenset.intersection_update",
+        "python.library.stdtypes#frozenset.symmetric_difference"
+      ]
+    },
+    {
+      "question_id": "31767173-52",
+      "top10": [
+        "numpy.reference.generated.numpy.where",
+        "numpy.reference.generated.numpy.argmax",
+        "numpy.reference.generated.numpy.ndarray.argmax",
+        "numpy.reference.generated.numpy.ndarray.argmin",
+        "numpy.reference.generated.numpy.maximum",
+        "numpy.reference.generated.numpy.argwhere",
+        "numpy.reference.generated.numpy.argsort",
+        "numpy.reference.generated.numpy.argmin",
+        "numpy.reference.generated.numpy.nonzero",
+        "numpy.reference.generated.numpy.recarray.argmax"
+      ]
+    },
+    {
+      "question_id": "8938449-32",
+      "top10": [
+        "matplotlib.figure_api#matplotlib.figure.Figure.gca",
+        "matplotlib.figure_api#matplotlib.figure.SubFigure.gca",
+        "matplotlib.figure_api#matplotlib.figure.FigureBase.gca",
+        "matplotlib.figure_api#matplotlib.figure.Figure.savefig",
+        "matplotlib.projections_api#matplotlib.projections.polar.PolarAxes.set_ylim",
+        "pandas.reference.api.pandas.series.plot",
+        "matplotlib.figure_api#matplotlib.figure.Figure.clf",
+        "matplotlib.figure_api#matplotlib.figure.Figure.subplots",
+        "matplotlib._as_gen.matplotlib.lines.line2d#matplotlib.lines.Line2D.set_data",
+        "matplotlib._as_gen.matplotlib.pyplot.ylim"
+      ]
+    },
+    {
+      "question_id": "31958637-91",
+      "top10": [
+        "python.library.stdtypes#str.find",
+        "python.library.re#re.findall",
+        "matplotlib_configuration_api#matplotlib.RcParams.find_all",
+        "python.library.stdtypes#bytearray.find",
+        "python.library.stdtypes#bytes.find",
+        "python.library.re#re.search",
+        "python.library.re#re.Pattern.search",
+        "pandas.reference.api.pandas.series.str.findall",
+        "python.library.re#re.compile",
+        "python.library.re#re.Match.start"
+      ]
+    },
+    {
+      "question_id": "21022865-77",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.apply",
+        "pandas.reference.api.pandas.dataframe.transpose",
+        "pandas.reference.api.pandas.dataframe.add",
+        "pandas.reference.api.pandas.dataframe.rmul",
+        "pandas.reference.api.pandas.dataframe.product",
+        "pandas.reference.api.pandas.dataframe.dot",
+        "pandas.reference.api.pandas.dataframe.applymap",
+        "pandas.reference.api.pandas.core.groupby.groupby.apply",
+        "pandas.reference.api.pandas.dataframe.multiply",
+        "pandas.reference.api.pandas.dataframe.set_index"
+      ]
+    },
+    {
+      "question_id": "35078261-21",
+      "top10": [
+        "python.library.operator#operator.itemgetter",
+        "python.library.functions#sorted",
+        "python.library.operator#operator.attrgetter",
+        "python.library.stdtypes#list.sort",
+        "python.library.stdtypes#dict.items",
+        "python.library.stdtypes#dict.values",
+        "torch.generated.torch.argsort#torch.argsort",
+        "torch.generated.torch.sort#torch.sort",
+        "pandas.reference.api.pandas.index.sort",
+        "python.library.collections#collections.Counter.most_common"
+      ]
+    },
+    {
+      "question_id": "21317384-58",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.drop_duplicates",
+        "pandas.reference.api.pandas.dataframe.apply",
+        "pandas.reference.api.pandas.series.drop_duplicates",
+        "pandas.reference.api.pandas.dataframe.merge",
+        "pandas.reference.api.pandas.dataframe.applymap",
+        "pandas.reference.api.pandas.series.apply",
+        "pandas.reference.api.pandas.dataframe.set_index",
+        "pandas.reference.api.pandas.dataframe.join",
+        "pandas.reference.api.pandas.dataframe.bfill",
+        "pandas.reference.api.pandas.series.dropna"
+      ]
+    },
+    {
+      "question_id": "4301069-72",
+      "top10": [
+        "python.library.stdtypes#dict.items",
+        "python.library.collections#collections.OrderedDict",
+        "python.library.pprint#pprint.PrettyPrinter.pformat",
+        "python.library.pprint#pprint.PrettyPrinter.pprint",
+        "python.library.pprint#pprint.pformat",
+        "python.library.pprint#pprint.pprint",
+        "python.library.operator#operator.itemgetter",
+        "python.library.pprint#pprint.saferepr",
+        "python.library.stdtypes#dict.keys",
+        "python.library.pprint#pprint.pp"
+      ]
+    },
+    {
+      "question_id": "10675054-45",
+      "top10": [
+        "python.library.importlib#importlib.import_module",
+        "python.library.importlib#importlib.__import__",
+        "python.library.functions#__import__",
+        "python.library.importlib#importlib.abc.Loader.exec_module",
+        "python.library.importlib#importlib.abc.Loader.load_module",
+        "python.library.importlib#importlib.util.set_package",
+        "python.library.zipimport#zipimport.zipimporter.load_module",
+        "python.library.importlib#importlib.resources.Package",
+        "python.library.importlib#importlib.abc.Loader.create_module",
+        "python.library.exceptions#ImportError"
+      ]
+    },
+    {
+      "question_id": "10675054-25",
+      "top10": [
+        "python.library.functions#__import__",
+        "python.library.importlib#importlib.__import__",
+        "python.library.importlib#importlib.abc.Loader.load_module",
+        "python.library.importlib#importlib.import_module",
+        "python.library.importlib#importlib.abc.Loader.exec_module",
+        "python.library.zipimport#zipimport.zipimporter.load_module",
+        "python.library.exceptions#ImportError",
+        "python.library.importlib#importlib.abc.Loader.create_module",
+        "django.ref.utils#django.utils.module_loading.import_string",
+        "python.library.importlib#importlib.util.module_for_loader"
+      ]
+    },
+    {
+      "question_id": "5503925-38",
+      "top10": [
+        "django.ref.models.fields#django.db.models.Field.get_db_prep_save",
+        "python.library.venv#venv.create",
+        "django.ref.models.fields#django.db.models.Field.to_python",
+        "django.ref.contrib.admin.index#django.contrib.admin.ModelAdmin.save_model",
+        "django.ref.request-response#django.http.QueryDict.update",
+        "django.ref.files.file#django.core.files.File.save",
+        "django.ref.forms.api#django.forms.BoundField.initial",
+        "django.ref.models.relations#django.db.models.fields.related.RelatedManager.create",
+        "django.ref.files.storage#django.core.files.storage.Storage.save",
+        "python.library.http.cookies#http.cookies.Morsel.update"
+      ]
+    },
+    {
+      "question_id": "5503925-47",
+      "top10": [
+        "django.ref.models.fields#django.db.models.Field.get_db_prep_save",
+        "django.ref.contrib.admin.index#django.contrib.admin.ModelAdmin.save_model",
+        "django.ref.request-response#django.http.QueryDict.update",
+        "django.ref.files.file#django.core.files.File.save",
+        "python.library.http.cookies#http.cookies.Morsel.update",
+        "django.ref.models.fields#django.db.models.Field.to_python",
+        "django.ref.files.storage#django.core.files.storage.Storage.save",
+        "python.library.venv#venv.create",
+        "django.ref.forms.api#django.forms.BoundField.initial",
+        "django.ref.contrib.admin.index#django.contrib.admin.ModelAdmin.delete_model"
+      ]
+    },
+    {
+      "question_id": "3431825-77",
+      "top10": [
+        "python.library.hashlib#hashlib.shake.hexdigest",
+        "python.library.hashlib#hashlib.hash.digest",
+        "python.library.hashlib#hashlib.hash.hexdigest",
+        "python.library.urllib.request#open",
+        "python.library.hashlib#hashlib.shake.digest",
+        "python.library.io#io.IOBase.seek",
+        "python.library.binascii#binascii.crc32",
+        "python.library.os#os.read",
+        "python.library.hashlib#hashlib.hash.update",
+        "python.library.hmac#hmac.digest"
+      ]
+    },
+    {
+      "question_id": "26266362-41",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.isnull",
+        "numpy.reference.generated.numpy.count_nonzero",
+        "python.library.functions#sum",
+        "pandas.reference.api.pandas.dataframe.notnull",
+        "pandas.reference.api.pandas.dataframe.sum",
+        "pandas.reference.api.pandas.dataframe.apply",
+        "pandas.reference.api.pandas.series.dropna",
+        "torch.generated.torch.count_nonzero#torch.count_nonzero",
+        "numpy.reference.generated.numpy.ndarray.sum",
+        "pandas.reference.api.pandas.core.groupby.dataframegroupby.count"
+      ]
+    },
+    {
+      "question_id": "15313250-71",
+      "top10": [
+        "python.library.stdtypes#str.find",
+        "matplotlib_configuration_api#matplotlib.RcParams.find_all",
+        "python.library.re#re.findall",
+        "python.library.stdtypes#bytearray.find",
+        "python.library.xml.etree.elementtree#xml.etree.ElementTree.Element.findall",
+        "python.library.stdtypes#bytes.find",
+        "python.library.re#re.compile",
+        "pandas.reference.api.pandas.series.str.findall",
+        "python.library.re#re.search",
+        "python.library.re#re.Pattern.findall"
+      ]
+    },
+    {
+      "question_id": "15313250-56",
+      "top10": [
+        "python.library.re#re.findall",
+        "python.library.stdtypes#str.find",
+        "python.library.re#re.compile",
+        "python.library.re#re.Pattern.search",
+        "python.library.re#re.search",
+        "matplotlib_configuration_api#matplotlib.RcParams.find_all",
+        "python.library.re#re.finditer",
+        "python.library.re#re.Match.start",
+        "python.library.re#re.Match.groups",
+        "python.library.stdtypes#bytearray.find"
+      ]
+    },
+    {
+      "question_id": "13496087-15",
+      "top10": [
+        "python.library.random#random.randbytes",
+        "python.library.uuid#uuid.uuid4",
+        "python.library.random#random.randint",
+        "python.library.random#random.Random",
+        "python.library.os#os.urandom",
+        "python.library.random#random.choice",
+        "python.library.hashlib#hashlib.hash.hexdigest",
+        "python.library.crypt#crypt.mksalt",
+        "python.library.hashlib#hashlib.shake.hexdigest",
+        "python.library.random#random.seed"
+      ]
+    },
+    {
+      "question_id": "13496087-80",
+      "top10": [
+        "python.library.random#random.randbytes",
+        "python.library.uuid#uuid.uuid4",
+        "python.library.random#random.randint",
+        "python.library.random#random.Random",
+        "python.library.os#os.urandom",
+        "python.library.random#random.choice",
+        "python.library.hashlib#hashlib.hash.hexdigest",
+        "python.library.crypt#crypt.mksalt",
+        "python.library.hashlib#hashlib.shake.hexdigest",
+        "python.library.random#random.seed"
+      ]
+    },
+    {
+      "question_id": "3805958-22",
+      "top10": [
+        "django.ref.files.file#django.core.files.File.delete",
+        "django.ref.contrib.admin.index#django.contrib.admin.ModelAdmin.delete_model",
+        "python.library.ast#ast.Delete",
+        "django.ref.files.file#django.core.files.File.save",
+        "django.ref.models.relations#django.db.models.fields.related.RelatedManager.remove",
+        "django.ref.contrib.admin.index#django.contrib.admin.ModelAdmin.save_model",
+        "django.ref.models.class#django.db.models.Model.objects",
+        "python.library.venv#venv.create",
+        "django.ref.models.relations#django.db.models.fields.related.RelatedManager.create",
+        "django.ref.files.storage#django.core.files.storage.Storage.save"
+      ]
+    },
+    {
+      "question_id": "8712332-35",
+      "top10": [
+        "numpy.reference.generated.numpy.argwhere",
+        "numpy.reference.generated.numpy.in1d",
+        "numpy.reference.generated.numpy.where",
+        "numpy.reference.generated.numpy.nonzero",
+        "numpy.reference.generated.numpy.take",
+        "numpy.reference.generated.numpy.all",
+        "numpy.reference.generated.numpy.ix_",
+        "numpy.reference.generated.numpy.any",
+        "python.library.array#array.array.index",
+        "numpy.reference.generated.numpy.flatnonzero"
+      ]
+    },
+    {
+      "question_id": "13353233-57",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.isin",
+        "pandas.reference.api.pandas.dataframe.apply",
+        "pandas.reference.api.pandas.series.isin",
+        "numpy.reference.generated.numpy.isin",
+        "pandas.reference.api.pandas.dataframe.where",
+        "pandas.reference.api.pandas.index.isin",
+        "pandas.reference.api.pandas.series.apply",
+        "pandas.reference.api.pandas.dataframe.applymap",
+        "pandas.reference.api.pandas.index.where",
+        "pandas.reference.api.pandas.dataframe.bfill"
+      ]
+    },
+    {
+      "question_id": "4324790-58",
+      "top10": [
+        "python.library.re#re.sub",
+        "python.library.stdtypes#str.translate",
+        "torch.generated.torch.sub#torch.sub",
+        "python.library.re#re.Match.group",
+        "python.library.stdtypes#str.replace",
+        "python.library.html#html.unescape",
+        "python.library.stdtypes#str.strip",
+        "python.library.stdtypes#str.join",
+        "python.library.re#re.findall",
+        "python.library.stdtypes#str.lstrip"
+      ]
+    },
+    {
+      "question_id": "27587127-62",
+      "top10": [
+        "python.library.datetime#datetime.datetime.now",
+        "python.library.datetime#datetime.datetime.fromtimestamp",
+        "python.library.datetime#datetime.datetime.utcnow",
+        "python.library.datetime#datetime.datetime.utcfromtimestamp",
+        "python.library.time#time.gmtime",
+        "python.library.time#time.strftime",
+        "python.library.datetime#datetime.date.today",
+        "python.library.datetime#datetime.date.fromtimestamp",
+        "python.library.datetime#datetime.datetime.replace",
+        "python.library.datetime#datetime.datetime.today"
+      ]
+    },
+    {
+      "question_id": "37084812-85",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.round",
+        "pandas.reference.api.pandas.series.round",
+        "pandas.reference.api.pandas.dataframe.astype",
+        "python.library.functions#round",
+        "pandas.reference.api.pandas.series.astype",
+        "python.library.decimal#decimal.Decimal",
+        "pandas.reference.api.pandas.timestamp.round",
+        "pandas.reference.api.pandas.datetimeindex.round",
+        "pandas.reference.api.pandas.series.dropna",
+        "pandas.reference.api.pandas.index.astype"
+      ]
+    },
+    {
+      "question_id": "39604780-88",
+      "top10": [
+        "python.library.functions#repr",
+        "python.library.functions#bool",
+        "python.library.functions#isinstance",
+        "python.library.operator#operator.truth",
+        "python.library.stdtypes#str.isprintable",
+        "python.library.functions#format",
+        "python.library.stdtypes#str.join",
+        "python.library.pprint#pprint.pformat",
+        "python.library.pprint#pprint.PrettyPrinter.isreadable",
+        "python.library.functions#any"
+      ]
+    },
+    {
+      "question_id": "11709079-7",
+      "top10": [
+        "python.library.re#re.findall",
+        "python.library.stdtypes#str.find",
+        "python.library.re#re.compile",
+        "matplotlib_configuration_api#matplotlib.RcParams.find_all",
+        "python.library.ast#ast.parse",
+        "python.library.stdtypes#bytearray.find",
+        "python.library.html.parser#html.parser.HTMLParser",
+        "python.library.re#re.finditer",
+        "pandas.reference.api.pandas.series.str.findall",
+        "python.library.re#re.Match.start"
+      ]
+    },
+    {
+      "question_id": "29034928-61",
+      "top10": [
+        "python.library.stdtypes#str.join",
+        "python.library.functions#map",
+        "pandas.reference.api.pandas.series.map",
+        "python.library.stdtypes#str.strip",
+        "pandas.reference.api.pandas.series.apply",
+        "python.library.stdtypes#str.replace",
+        "pandas.reference.api.pandas.series.str.get_dummies",
+        "pandas.reference.api.pandas.dataframe.applymap",
+        "pandas.reference.api.pandas.series.str.join",
+        "pandas.reference.api.pandas.series.tolist"
+      ]
+    },
+    {
+      "question_id": "4690366-20",
+      "top10": [
+        "python.library.functions#zip",
+        "python.library.itertools#itertools.product",
+        "python.library.itertools#itertools.zip_longest",
+        "numpy.reference.generated.numpy.matrix.ravel",
+        "numpy.reference.generated.numpy.matrix",
+        "numpy.reference.generated.numpy.matrix.prod",
+        "numpy.reference.generated.numpy.matrix.transpose",
+        "numpy.reference.generated.numpy.triu",
+        "numpy.reference.generated.numpy.matrix.repeat",
+        "numpy.reference.generated.numpy.prod"
+      ]
+    },
+    {
+      "question_id": "9875964-60",
+      "top10": [
+        "python.library.math#math.radians",
+        "python.library.math#math.degrees",
+        "numpy.reference.generated.numpy.radians",
+        "numpy.reference.generated.numpy.degrees",
+        "numpy.reference.generated.numpy.rad2deg",
+        "python.library.math#math.tan",
+        "python.library.math#math.atan",
+        "python.library.math#math.sin",
+        "python.library.math#math.cos",
+        "python.library.math#math.acos"
+      ]
+    },
+    {
+      "question_id": "18176933-47",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.set_index",
+        "pandas.reference.api.pandas.dataframe.reindex_like",
+        "pandas.reference.api.pandas.dataframe.reset_index",
+        "pandas.reference.api.pandas.dataframe.pivot_table",
+        "pandas.reference.api.pandas.dataframe.pivot",
+        "pandas.reference.api.pandas.dataframe.reindex",
+        "pandas.reference.api.pandas.dataframe.bfill",
+        "pandas.reference.api.pandas.dataframe.combine_first",
+        "pandas.reference.api.pandas.index.reindex",
+        "pandas.reference.api.pandas.dataframe.ffill"
+      ]
+    },
+    {
+      "question_id": "1892339-81",
+      "top10": [
+        "numpy.reference.generated.numpy.insert",
+        "python.library.curses#curses.window.setscrreg",
+        "python.library.curses#curses.window.scroll",
+        "python.library.webbrowser#webbrowser.open",
+        "python.library.curses#curses.window.mvderwin",
+        "python.library.webbrowser#webbrowser.controller.open",
+        "python.library.curses#curses.window.inch",
+        "python.library.curses#curses.window.insertln",
+        "python.library.webbrowser#webbrowser.open_new",
+        "python.library.curses#curses.window.insdelln"
+      ]
+    },
+    {
+      "question_id": "18137341-8",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.apply",
+        "pandas.reference.api.pandas.dataframe.applymap",
+        "pandas.reference.api.pandas.core.groupby.groupby.apply",
+        "pandas.reference.api.pandas.core.groupby.groupby.sum",
+        "pandas.reference.api.pandas.core.groupby.groupby.max",
+        "pandas.reference.api.pandas.core.groupby.dataframegroupby.transform",
+        "pandas.reference.api.pandas.dataframe.groupby",
+        "pandas.reference.api.pandas.dataframe.sum",
+        "pandas.reference.api.pandas.dataframe.transform",
+        "pandas.reference.api.pandas.core.groupby.dataframegroupby.size"
+      ]
+    },
+    {
+      "question_id": "10973614-40",
+      "top10": [
+        "python.library.json#json.loads",
+        "python.library.json#json.JSONDecoder.decode",
+        "python.library.json#json.dumps",
+        "python.library.json#json.JSONDecoder.raw_decode",
+        "python.library.json#json.load",
+        "python.library.json#json.JSONEncoder.encode",
+        "python.library.json#json.JSONEncoder.iterencode",
+        "python.library.json#json.JSONDecoder",
+        "python.library.marshal#marshal.dumps",
+        "python.library.ast#ast.literal_eval"
+      ]
+    },
+    {
+      "question_id": "10973614-6",
+      "top10": [
+        "python.library.json#json.loads",
+        "python.library.json#json.JSONDecoder.decode",
+        "python.library.json#json.dumps",
+        "python.library.json#json.JSONDecoder.raw_decode",
+        "python.library.json#json.load",
+        "python.library.json#json.JSONEncoder.encode",
+        "python.library.json#json.JSONEncoder.iterencode",
+        "python.library.json#json.JSONDecoder",
+        "python.library.marshal#marshal.dumps",
+        "python.library.ast#ast.literal_eval"
+      ]
+    },
+    {
+      "question_id": "1823058-88",
+      "top10": [
+        "python.library.locale#locale.format_string",
+        "python.library.functions#format",
+        "python.library.stdtypes#str.format",
+        "python.library.locale#locale.format",
+        "python.library.functions#round",
+        "python.library.stdtypes#str.isdigit",
+        "python.library.stdtypes#str.replace",
+        "python.library.locale#locale.normalize",
+        "python.library.locale#locale.str",
+        "python.library.decimal#decimal.Decimal"
+      ]
+    },
+    {
+      "question_id": "34358278-63",
+      "top10": [
+        "python.library.json#json.dumps",
+        "django.ref.request-response#django.http.QueryDict.urlencode",
+        "django.ref.request-response#django.http.QueryDict.__init__",
+        "python.library.logging#logging.Filter.filter",
+        "python.library.http.client#http.client.HTTPResponse",
+        "werkzeug.urls.index#werkzeug.urls.BaseURL.decode_query",
+        "django.ref.models.fields#django.db.models.Field.get_db_prep_save",
+        "python.library.urllib.parse#urllib.parse.urlencode",
+        "python.library.logging#logging.Handler.filter",
+        "django.ref.request-response#django.http.HttpRequest.POST"
+      ]
+    },
+    {
+      "question_id": "14406214-99",
+      "top10": [
+        "matplotlib.projections_api#matplotlib.projections.polar.PolarAxes.set_ylim",
+        "matplotlib._as_gen.matplotlib.axes.axes.set_ylim",
+        "matplotlib._as_gen.matplotlib.pyplot.ylim",
+        "matplotlib._as_gen.matplotlib.pyplot.xlim",
+        "matplotlib.figure_api#matplotlib.figure.Figure.gca",
+        "matplotlib._as_gen.matplotlib.gridspec.gridspecbase#matplotlib.gridspec.GridSpecBase.subplots",
+        "matplotlib.axis_api#matplotlib.axis.Axis",
+        "matplotlib._as_gen.matplotlib.axes.axes.set_xlim",
+        "matplotlib._as_gen.matplotlib.axes.axes.get_ylim",
+        "matplotlib.figure_api#matplotlib.figure.Figure.add_subplot"
+      ]
+    },
+    {
+      "question_id": "6407362-46",
+      "top10": [
+        "python.library.datetime#datetime.date.today",
+        "python.library.datetime#datetime.date.toordinal",
+        "python.library.time#time.strftime",
+        "python.library.datetime#datetime.datetime.now",
+        "python.library.datetime#datetime.datetime.today",
+        "python.library.datetime#datetime.datetime.strptime",
+        "python.library.datetime#datetime.datetime.fromisocalendar",
+        "python.library.datetime#datetime.date.fromisocalendar",
+        "python.library.datetime#datetime.datetime.date",
+        "python.library.datetime#datetime.date.fromordinal"
+      ]
+    },
+    {
+      "question_id": "15445981-81",
+      "top10": [
+        "python.library.urllib.request#urllib.request.HTTPDigestAuthHandler",
+        "python.library.urllib.request#urllib.request.URLopener.retrieve",
+        "python.library.urllib.parse#urllib.parse.urlencode",
+        "python.library.http.client#http.client.HTTPResponse.getheader",
+        "python.library.urllib.request#urllib.request.install_opener",
+        "python.library.ossaudiodev#ossaudiodev.oss_audio_device.post",
+        "python.library.urllib.request#urllib.request.HTTPBasicAuthHandler",
+        "python.library.nntplib#nntplib.NNTP.post",
+        "python.library.urllib.request#urllib.request.AbstractBasicAuthHandler",
+        "python.library.urllib.request#urllib.request.urlretrieve"
+      ]
+    },
+    {
+      "question_id": "798854-41",
+      "top10": [
+        "python.library.itertools#itertools.product",
+        "python.library.functions#zip",
+        "python.library.itertools#itertools.zip_longest",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.itertools#itertools.combinations",
+        "python.library.itertools#itertools.permutations",
+        "python.library.itertools#itertools.repeat",
+        "python.library.itertools#itertools.chain",
+        "python.library.math#math.prod",
+        "python.library.functions#range"
+      ]
+    },
+    {
+      "question_id": "1957273-17",
+      "top10": [
+        "python.library.random#random.randbytes",
+        "python.library.stdtypes#str.join",
+        "python.library.stdtypes#bytearray.join",
+        "python.library.random#random.choice",
+        "python.library.random#random.randint",
+        "python.library.stdtypes#bytes.join",
+        "python.library.os#os.urandom",
+        "python.library.random#random.Random",
+        "python.library.functions#chr",
+        "python.library.stdtypes#str.upper"
+      ]
+    },
+    {
+      "question_id": "2150739-61",
+      "top10": [
+        "python.library.time#time.strftime",
+        "python.library.datetime#datetime.datetime.now",
+        "python.library.datetime#datetime.datetime.strftime",
+        "python.library.datetime#datetime.datetime.strptime",
+        "python.library.time#time.gmtime",
+        "python.library.datetime#datetime.date.strftime",
+        "python.library.time#time.time",
+        "python.library.time#time.strptime",
+        "python.library.datetime#datetime.date.today",
+        "python.library.datetime#datetime.datetime.isoformat"
+      ]
+    },
+    {
+      "question_id": "2150739-5",
+      "top10": [
+        "python.library.datetime#datetime.datetime.isoformat",
+        "python.library.time#time.strftime",
+        "python.library.datetime#datetime.date.isoformat",
+        "python.library.datetime#datetime.datetime.utcfromtimestamp",
+        "python.library.datetime#datetime.tzinfo.utcoffset",
+        "python.library.datetime#datetime.datetime.now",
+        "python.library.datetime#datetime.time.isoformat",
+        "python.library.datetime#datetime.datetime.replace",
+        "python.library.time#time.gmtime",
+        "python.library.datetime#datetime.datetime.utcnow"
+      ]
+    },
+    {
+      "question_id": "7794208-3",
+      "top10": [
+        "python.library.stdtypes#str.join",
+        "python.library.stdtypes#set",
+        "python.library.stdtypes#bytearray.join",
+        "python.library.functions#set",
+        "torch.generated.torch.unique#torch.unique",
+        "python.library.stdtypes#str.rsplit",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "torch.tensors#torch.Tensor.unique",
+        "python.library.stdtypes#str.lower",
+        "python.library.stdtypes#bytes.join"
+      ]
+    },
+    {
+      "question_id": "773814-28",
+      "top10": [
+        "matplotlib.projections_api#matplotlib.projections.polar.PolarAxes.set_ylim",
+        "matplotlib._as_gen.matplotlib.axes.axes.set_ylim",
+        "matplotlib._as_gen.matplotlib.pyplot.semilogx",
+        "matplotlib._as_gen.matplotlib.axes.axes.semilogx",
+        "matplotlib.projections_api#matplotlib.projections.polar.PolarAxes.set_yscale",
+        "matplotlib.projections_api#matplotlib.projections.geo.GeoAxes.set_xscale",
+        "matplotlib.projections_api#matplotlib.projections.geo.GeoAxes.set_yscale",
+        "matplotlib._as_gen.matplotlib.pyplot.loglog",
+        "matplotlib._as_gen.matplotlib.axes.axes.loglog",
+        "matplotlib._as_gen.matplotlib.axes.axes.set_xlim"
+      ]
+    },
+    {
+      "question_id": "9590965-88",
+      "top10": [
+        "python.library.struct#struct.unpack",
+        "python.library.ipaddress#ipaddress.v4_int_to_packed",
+        "python.library.ipaddress#ipaddress.v6_int_to_packed",
+        "python.library.ipaddress#ipaddress.IPv4Address",
+        "python.library.socket#socket.inet_ntoa",
+        "python.library.functions#hex",
+        "python.library.functions#int",
+        "python.library.functions#bin",
+        "python.library.ipaddress#ipaddress.ip_address",
+        "python.library.functions#ord"
+      ]
+    },
+    {
+      "question_id": "10565598-47",
+      "top10": [
+        "numpy.reference.generated.numpy.any",
+        "numpy.reference.generated.numpy.matrix.any",
+        "python.library.functions#any",
+        "numpy.reference.generated.numpy.all",
+        "numpy.reference.generated.numpy.in1d",
+        "numpy.reference.generated.numpy.record.any",
+        "numpy.reference.generated.numpy.array_equiv",
+        "numpy.reference.generated.numpy.ndarray.all",
+        "numpy.reference.generated.numpy.ndarray.any",
+        "numpy.reference.generated.numpy.recarray.any"
+      ]
+    },
+    {
+      "question_id": "21206395-91",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.sum",
+        "python.library.functions#sum",
+        "numpy.reference.generated.numpy.ndarray.sum",
+        "pandas.reference.api.pandas.dataframe.to_csv",
+        "pandas.reference.api.pandas.core.groupby.groupby.sum",
+        "pandas.reference.api.pandas.read_csv",
+        "torch.sparse#torch.sparse.sum",
+        "numpy.reference.generated.numpy.sum",
+        "pandas.reference.api.pandas.series.to_csv",
+        "pandas.reference.api.pandas.dataframe.cumsum"
+      ]
+    },
+    {
+      "question_id": "13167391-7",
+      "top10": [
+        "numpy.reference.generated.numpy.isin",
+        "pandas.reference.api.pandas.dataframe.isin",
+        "pandas.reference.api.pandas.core.groupby.groupby.max",
+        "pandas.reference.api.pandas.core.groupby.dataframegroupby.count",
+        "pandas.reference.api.pandas.index.isin",
+        "pandas.reference.api.pandas.core.groupby.groupby.apply",
+        "pandas.reference.api.pandas.core.groupby.groupby.count",
+        "pandas.reference.api.pandas.dataframe.agg",
+        "pandas.reference.api.pandas.core.groupby.groupby.get_group",
+        "pandas.reference.api.pandas.core.groupby.groupby.sum"
+      ]
+    },
+    {
+      "question_id": "2849286-49",
+      "top10": [
+        "matplotlib.projections_api#matplotlib.projections.polar.PolarAxes.set_ylim",
+        "matplotlib._as_gen.matplotlib.gridspec.gridspecbase#matplotlib.gridspec.GridSpecBase.subplots",
+        "matplotlib._as_gen.matplotlib.axes.axes.set_ylim",
+        "matplotlib.figure_api#matplotlib.figure.Figure.add_subplot",
+        "matplotlib.figure_api#matplotlib.figure.Figure.gca",
+        "matplotlib._as_gen.matplotlib.pyplot.ylim",
+        "matplotlib.figure_api#matplotlib.figure.SubFigure.gca",
+        "matplotlib.figure_api#matplotlib.figure.Figure.subplots",
+        "matplotlib.ticker_api#matplotlib.ticker.AutoMinorLocator",
+        "matplotlib.figure_api#matplotlib.figure.FigureBase.add_subplot"
+      ]
+    },
+    {
+      "question_id": "30483977-35",
+      "top10": [
+        "python.library.time#time.strftime",
+        "python.library.datetime#datetime.date.strftime",
+        "python.library.datetime#datetime.datetime.strftime",
+        "python.library.time#time.strptime",
+        "python.library.datetime#datetime.datetime.strptime",
+        "python.library.time#time.gmtime",
+        "python.library.datetime#datetime.date.isoformat",
+        "python.library.datetime#datetime.date.today",
+        "python.library.datetime#datetime.time.strftime",
+        "python.library.datetime#datetime.date.toordinal"
+      ]
+    },
+    {
+      "question_id": "5333244-64",
+      "top10": [
+        "django.ref.files.file#django.core.files.File.file",
+        "django.ref.files.file#django.core.files.File",
+        "django.ref.files.file#django.core.files.File.close",
+        "python.library.urllib.request#open",
+        "python.library.os#os.fdopen",
+        "python.library.os#os.write",
+        "skimage.api.skimage.io#skimage.io.imsave",
+        "pygame.ref.midi#pygame.midi.Output.close",
+        "matplotlib.image_api#matplotlib.image.imsave",
+        "skimage.api.skimage.io#skimage.io.imshow"
+      ]
+    },
+    {
+      "question_id": "13557937-95",
+      "top10": [
+        "python.library.functions#bin",
+        "python.library.functions#int",
+        "python.library.decimal#decimal.Decimal.shift",
+        "python.library.stdtypes#bytearray.join",
+        "python.library.stdtypes#bytes.join",
+        "python.library.functions#round",
+        "python.library.struct#struct.unpack",
+        "python.library.binascii#binascii.hexlify",
+        "python.library.stdtypes#str.join",
+        "python.library.functions#ord"
+      ]
+    },
+    {
+      "question_id": "8735312-37",
+      "top10": [
+        "python.library.os.path#os.path.join",
+        "python.library.os.path#os.path.normpath",
+        "python.library.os#os.rmdir",
+        "python.library.shutil#shutil.copy",
+        "python.library.shutil#shutil.copymode",
+        "python.library.os#os.listdir",
+        "python.library.os#os.chdir",
+        "python.library.os#os.mkdir",
+        "python.library.os.path#os.path.relpath",
+        "python.library.os#os.renames"
+      ]
+    },
+    {
+      "question_id": "6480441-53",
+      "top10": [
+        "python.library.xml.dom#xml.dom.Node.appendChild",
+        "python.library.xml.dom#xml.dom.Node.nodeType",
+        "numpy.reference.generated.numpy.matrix.view",
+        "torch.fx#torch.fx.Graph.create_node",
+        "numpy.reference.generated.numpy.matrix.ravel",
+        "numpy.reference.generated.numpy.zeros",
+        "python.library.platform#platform.node",
+        "numpy.reference.generated.numpy.insert",
+        "numpy.reference.generated.numpy.empty",
+        "torch.fx#torch.fx.Node"
+      ]
+    },
+    {
+      "question_id": "18079029-69",
+      "top10": [
+        "numpy.reference.generated.numpy.argwhere",
+        "numpy.reference.generated.numpy.indices",
+        "numpy.reference.generated.numpy.where",
+        "numpy.reference.generated.numpy.record.argsort",
+        "numpy.reference.generated.numpy.argsort",
+        "python.library.array#array.array.index",
+        "numpy.reference.generated.numpy.in1d",
+        "numpy.reference.generated.numpy.nonzero",
+        "numpy.reference.generated.numpy.ix_",
+        "numpy.reference.generated.numpy.ndarray.argsort"
+      ]
+    },
+    {
+      "question_id": "33769531-95",
+      "top10": [
+        "python.library.functions#bin",
+        "python.library.struct#struct.unpack",
+        "python.library.binascii#binascii.hexlify",
+        "python.library.functions#ord",
+        "python.library.stdtypes#bytearray.fromhex",
+        "python.library.functions#hex",
+        "python.library.stdtypes#bytes.fromhex",
+        "python.library.binascii#binascii.unhexlify",
+        "python.library.functions#bytes",
+        "python.library.struct#struct.unpack_from"
+      ]
+    },
+    {
+      "question_id": "39988589-27",
+      "top10": [
+        "numpy.reference.generated.numpy.isin",
+        "pandas.reference.api.pandas.dataframe.isin",
+        "pandas.reference.api.pandas.series.isin",
+        "pandas.reference.api.pandas.index.isin",
+        "python.library.functions#any",
+        "pandas.reference.api.pandas.dataframe.applymap",
+        "pandas.reference.api.pandas.series.apply",
+        "pandas.reference.api.pandas.dataframe.apply",
+        "pandas.reference.api.pandas.dataframe.notnull",
+        "python.library.stdtypes#dict.values"
+      ]
+    },
+    {
+      "question_id": "311627-6",
+      "top10": [
+        "python.library.time#time.strftime",
+        "python.library.datetime#datetime.datetime.strftime",
+        "python.library.datetime#datetime.date.strftime",
+        "python.library.time#time.strptime",
+        "python.library.time#time.gmtime",
+        "python.library.datetime#datetime.time.strftime",
+        "python.library.time#time.time",
+        "python.library.datetime#datetime.datetime.strptime",
+        "python.library.time#time.mktime",
+        "python.library.datetime#datetime.date.isoformat"
+      ]
+    },
+    {
+      "question_id": "3940128-54",
+      "top10": [
+        "python.library.array#array.array.reverse",
+        "python.library.functions#reversed",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.collections#collections.deque.reverse",
+        "python.library.operator#operator.itemgetter",
+        "python.library.functions#iter",
+        "python.library.functions#enumerate",
+        "python.library.itertools#itertools.chain",
+        "python.library.itertools#itertools.dropwhile",
+        "python.library.itertools#itertools.tee"
+      ]
+    },
+    {
+      "question_id": "3940128-11",
+      "top10": [
+        "python.library.array#array.array.reverse",
+        "python.library.functions#reversed",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.collections#collections.deque.reverse",
+        "python.library.operator#operator.itemgetter",
+        "python.library.functions#iter",
+        "python.library.functions#enumerate",
+        "python.library.itertools#itertools.chain",
+        "python.library.itertools#itertools.dropwhile",
+        "python.library.itertools#itertools.tee"
+      ]
+    },
+    {
+      "question_id": "9755538-3",
+      "top10": [
+        "python.library.uuid#uuid.uuid4",
+        "python.library.random#random.sample",
+        "python.library.random#random.Random",
+        "python.library.random#random.choice",
+        "python.library.random#random.randint",
+        "python.library.random#random.shuffle",
+        "python.library.random#random.randbytes",
+        "python.library.random#random.choices",
+        "python.library.random#random.seed",
+        "python.library.random#random.randrange"
+      ]
+    },
+    {
+      "question_id": "9706041-13",
+      "top10": [
+        "python.library.bisect#bisect.bisect_left",
+        "python.library.collections#collections.deque.index",
+        "python.library.functions#enumerate",
+        "python.library.operator#operator.indexOf",
+        "python.library.operator#operator.__index__",
+        "python.library.operator#operator.index",
+        "python.library.stdtypes#str.index",
+        "numpy.reference.generated.numpy.ndarray.argmin",
+        "python.library.array#array.array.index",
+        "python.library.stdtypes#str.find"
+      ]
+    },
+    {
+      "question_id": "31143732-11",
+      "top10": [
+        "python.library.functions#range",
+        "python.library.stdtypes#range",
+        "python.library.functions#enumerate",
+        "python.library.itertools#itertools.product",
+        "torch.generated.torch.range#torch.range",
+        "python.library.random#random.randint",
+        "python.library.itertools#itertools.repeat",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.itertools#itertools.combinations",
+        "python.library.functions#zip"
+      ]
+    },
+    {
+      "question_id": "31143732-14",
+      "top10": [
+        "numpy.reference.generated.numpy.repeat",
+        "numpy.reference.generated.numpy.arange",
+        "python.library.functions#range",
+        "numpy.reference.generated.numpy.ndarray.repeat",
+        "numpy.reference.generated.numpy.matrix.repeat",
+        "numpy.reference.generated.numpy.tile",
+        "numpy.reference.generated.numpy.searchsorted",
+        "numpy.reference.generated.numpy.split",
+        "numpy.reference.generated.numpy.array",
+        "numpy.reference.generated.numpy.power"
+      ]
+    },
+    {
+      "question_id": "13368723-57",
+      "top10": [
+        "python.library.operator#operator.itemgetter",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.itertools#itertools.zip_longest",
+        "python.library.itertools#itertools.groupby",
+        "python.library.functions#zip",
+        "python.library.itertools#itertools.chain",
+        "python.library.itertools#itertools.tee",
+        "python.library.functions#iter",
+        "python.library.itertools#itertools.takewhile",
+        "python.library.itertools#itertools.dropwhile"
+      ]
+    },
+    {
+      "question_id": "11764260-82",
+      "top10": [
+        "numpy.reference.generated.numpy.argmin",
+        "numpy.reference.generated.numpy.ndarray.argmin",
+        "numpy.reference.generated.numpy.ma.maskedarray.argmin",
+        "numpy.reference.generated.numpy.minimum",
+        "numpy.reference.generated.numpy.ma.argmin",
+        "numpy.reference.generated.numpy.recarray.argmin",
+        "numpy.reference.generated.numpy.matrix.argmin",
+        "numpy.reference.generated.numpy.nonzero",
+        "numpy.reference.generated.numpy.amin",
+        "numpy.reference.generated.numpy.argmax"
+      ]
+    },
+    {
+      "question_id": "3097866-25",
+      "top10": [
+        "python.library.stdtypes#dict.items",
+        "python.library.stdtypes#dict.values",
+        "python.library.functions#dict",
+        "python.library.stdtypes#dict.keys",
+        "python.library.operator#operator.itemgetter",
+        "python.library.operator#operator.getitem",
+        "python.library.contextvars#contextvars.Context.values",
+        "python.library.stdtypes#dict",
+        "python.library.functions#iter",
+        "python.library.functions#list"
+      ]
+    },
+    {
+      "question_id": "3097866-93",
+      "top10": [
+        "python.library.stdtypes#dict.items",
+        "python.library.operator#operator.getitem",
+        "python.library.stdtypes#dict.values",
+        "python.library.functions#dict",
+        "python.library.stdtypes#dict.keys",
+        "python.library.operator#operator.__getitem__",
+        "python.library.operator#operator.itemgetter",
+        "python.library.operator#operator.__delitem__",
+        "python.library.operator#operator.__setitem__",
+        "python.library.functions#iter"
+      ]
+    },
+    {
+      "question_id": "16040156-42",
+      "top10": [
+        "python.library.operator#operator.itemgetter",
+        "python.library.functions#tuple",
+        "python.library.functions#zip",
+        "python.library.itertools#itertools.zip_longest",
+        "python.library.itertools#itertools.chain.from_iterable",
+        "python.library.itertools#itertools.tee",
+        "python.library.functions#reversed",
+        "python.library.functions#enumerate",
+        "python.library.functions#list",
+        "python.library.functools#functools.reduce"
+      ]
+    },
+    {
+      "question_id": "510357-53",
+      "top10": [
+        "python.library.io#io.IOBase.readline",
+        "python.library.readline",
+        "python.library.io#io.TextIOBase.readline",
+        "python.library.code#code.InteractiveConsole.raw_input",
+        "python.library.os#os.read",
+        "python.library.fileinput#fileinput.fileno",
+        "python.library.io#io.RawIOBase.read",
+        "python.library.codecs#codecs.StreamReader.readline",
+        "python.library.io#io.TextIOBase.read",
+        "python.library.io#io.IOBase.readlines"
+      ]
+    },
+    {
+      "question_id": "5430470-56",
+      "top10": [
+        "python.library.stdtypes#dict.items",
+        "python.library.stdtypes#dict.values",
+        "django.ref.request-response#django.http.QueryDict.values",
+        "python.library.operator#operator.itemgetter",
+        "werkzeug.datastructures.index#werkzeug.datastructures.MultiDict.getlist",
+        "python.library.contextvars#contextvars.Context.values",
+        "python.library.stdtypes#dict.keys",
+        "python.library.email.compat32-message#email.message.Message.get_all",
+        "django.ref.class-based-views.generic-display#django.views.generic.list.BaseListView.get",
+        "werkzeug.datastructures.index#werkzeug.datastructures.Headers.getlist"
+      ]
+    },
+    {
+      "question_id": "12141150-81",
+      "top10": [
+        "python.library.functions#min",
+        "python.library.functions#max",
+        "python.library.bisect#bisect.bisect_left",
+        "python.library.functions#enumerate",
+        "python.library.math#math.floor",
+        "torch.generated.torch.floor#torch.floor",
+        "python.library.collections#collections.deque.index",
+        "torch.generated.torch.max#torch.max",
+        "python.library.operator#operator.__index__",
+        "python.library.math#math.ceil"
+      ]
+    },
+    {
+      "question_id": "17426386-88",
+      "top10": [
+        "python.library.stdtypes#str.join",
+        "python.library.stdtypes#str.format",
+        "python.library.stdtypes#bytearray.join",
+        "python.library.stdtypes#bytes.join",
+        "python.library.functions#format",
+        "python.library.locale#locale.format_string",
+        "python.library.functions#repr",
+        "python.library.stdtypes#float.hex",
+        "python.library.string#string.Formatter.format",
+        "tensorflow.strings.join"
+      ]
+    },
+    {
+      "question_id": "1015142-46",
+      "top10": [
+        "python.library.functions#compile",
+        "python.library.functions#exec",
+        "python.library.pdb#pdb.runeval",
+        "python.library.pdb#pdb.run",
+        "python.library.os#os.execv",
+        "python.library.os#os.execl",
+        "python.library.py_compile#py_compile.compile",
+        "python.library.os#os.system",
+        "python.library.os#os.execvp",
+        "python.library.os#os.execle"
+      ]
+    },
+    {
+      "question_id": "4433017-13",
+      "top10": [
+        "python.library.struct#struct.unpack",
+        "python.library.stdtypes#int.from_bytes",
+        "python.library.struct#struct.unpack_from",
+        "python.library.stdtypes#bytes.fromhex",
+        "python.library.stdtypes#bytearray.fromhex",
+        "python.library.stdtypes#int.to_bytes",
+        "python.library.binascii#binascii.hexlify",
+        "python.library.functions#bytes",
+        "python.library.struct#struct.iter_unpack",
+        "python.library.functions#ord"
+      ]
+    },
+    {
+      "question_id": "2030053-18",
+      "top10": [
+        "python.library.random#random.randbytes",
+        "python.library.random#random.choice",
+        "python.library.random#random.randint",
+        "python.library.stdtypes#str.join",
+        "python.library.stdtypes#bytearray.join",
+        "python.library.os#os.urandom",
+        "python.library.stdtypes#bytes.join",
+        "python.library.random#random.Random",
+        "python.library.stdtypes#bytearray.ljust",
+        "python.library.stdtypes#bytes.ljust"
+      ]
+    },
+    {
+      "question_id": "13303100-52",
+      "top10": [
+        "python.library.functions#getattr",
+        "python.library.functions#hasattr",
+        "python.library.functions#isinstance",
+        "python.library.functions#vars",
+        "python.library.inspect#inspect.ismethod",
+        "python.library.inspect#inspect.getmembers",
+        "python.library.functions#type",
+        "python.library.pickle#object.__getstate__",
+        "python.library.inspect#inspect.getsource",
+        "python.library.functions#object"
+      ]
+    },
+    {
+      "question_id": "10750802-58",
+      "top10": [
+        "python.library.argparse#argparse.ArgumentParser.parse_args",
+        "python.library.argparse#argparse.ArgumentParser.add_argument",
+        "python.library.argparse#argparse.ArgumentParser",
+        "python.library.argparse#argparse.ArgumentParser.add_subparsers",
+        "python.library.argparse#argparse.ArgumentParser.print_usage",
+        "python.library.argparse#argparse.ArgumentParser.add_mutually_exclusive_group",
+        "python.library.argparse#argparse.ArgumentParser.add_argument_group",
+        "python.library.argparse#argparse.ArgumentParser.convert_arg_line_to_args",
+        "python.library.argparse#argparse.ArgumentParser.print_help",
+        "python.library.argparse#argparse.ArgumentParser.exit"
+      ]
+    },
+    {
+      "question_id": "42442428-5",
+      "top10": [
+        "python.library.operator#operator.itemgetter",
+        "python.library.collections#collections.Counter",
+        "python.library.collections#collections.Counter.most_common",
+        "python.library.functions#max",
+        "python.library.stdtypes#dict.values",
+        "python.library.collections#collections.Counter.elements",
+        "python.library.functions#min",
+        "python.library.math#math.floor",
+        "python.library.bisect#bisect.bisect_left",
+        "python.library.stdtypes#dict.items"
+      ]
+    },
+    {
+      "question_id": "36875258-12",
+      "top10": [
+        "python.library.shutil#shutil.copyfile",
+        "python.library.shutil#shutil.copyfileobj",
+        "python.library.urllib.request#open",
+        "django.ref.files.file#django.core.files.File.close",
+        "python.library.io#io.IOBase.seek",
+        "python.library.os#os.close",
+        "django.ref.files.file#django.core.files.File",
+        "python.library.shutil#shutil.copy",
+        "python.library.functions#open",
+        "python.library.os#os.read"
+      ]
+    },
+    {
+      "question_id": "89228-69",
+      "top10": [
+        "python.library.os#os.system",
+        "python.library.subprocess#subprocess.Popen",
+        "python.library.subprocess#subprocess.Popen.communicate",
+        "python.library.subprocess#subprocess.check_call",
+        "python.library.subprocess#subprocess.call",
+        "python.library.os#os.execv",
+        "python.library.subprocess#subprocess.check_output",
+        "python.library.pty#pty.fork",
+        "python.library.os#os.execvp",
+        "python.library.os#os.popen"
+      ]
+    },
+    {
+      "question_id": "89228-17",
+      "top10": [
+        "python.library.os#os.system",
+        "python.library.subprocess#subprocess.Popen",
+        "python.library.subprocess#subprocess.Popen.communicate",
+        "python.library.subprocess#subprocess.check_call",
+        "python.library.subprocess#subprocess.call",
+        "python.library.os#os.execv",
+        "python.library.subprocess#subprocess.check_output",
+        "python.library.pty#pty.fork",
+        "python.library.os#os.execvp",
+        "python.library.os#os.popen"
+      ]
+    },
+    {
+      "question_id": "89228-83",
+      "top10": [
+        "python.library.subprocess#subprocess.check_call",
+        "python.library.subprocess#subprocess.check_output",
+        "python.library.subprocess#subprocess.Popen.communicate",
+        "python.library.subprocess#subprocess.call",
+        "python.library.subprocess#subprocess.Popen",
+        "python.library.os#os.system",
+        "python.library.os#os.execv",
+        "python.library.os#os.popen",
+        "python.library.os#os.execvp",
+        "python.library.os#os.execl"
+      ]
+    },
+    {
+      "question_id": "1966207-46",
+      "top10": [
+        "python.library.array#array.array.tolist",
+        "numpy.reference.generated.numpy.array",
+        "python.library.stdtypes#memoryview.tolist",
+        "numpy.reference.generated.numpy.ndarray.tolist",
+        "numpy.reference.generated.numpy.record.tolist",
+        "numpy.reference.generated.numpy.split",
+        "numpy.reference.generated.numpy.matrix.tolist",
+        "numpy.reference.generated.numpy.reshape",
+        "numpy.reference.generated.numpy.ravel",
+        "numpy.reference.generated.numpy.ndarray.ravel"
+      ]
+    },
+    {
+      "question_id": "11816315-65",
+      "top10": [
+        "python.library.os#os.renames",
+        "python.library.os#os.unlink",
+        "python.library.os.path#os.path.join",
+        "python.library.shutil#shutil.copymode",
+        "python.library.shutil#shutil.copyfile",
+        "python.library.os.path#os.path.normpath",
+        "python.library.shutil#shutil.copy",
+        "python.library.os#os.rmdir",
+        "python.library.os#os.listdir",
+        "python.library.os.path#os.path.basename"
+      ]
+    },
+    {
+      "question_id": "5137497-38",
+      "top10": [
+        "python.library.os#os.listdir",
+        "python.library.os#os.getcwd",
+        "python.library.os.path#os.path.dirname",
+        "python.library.os.path#os.path.normpath",
+        "python.library.os.path#os.path.relpath",
+        "python.library.os#os.scandir",
+        "python.library.os#os.chdir",
+        "python.library.os.path#os.path.join",
+        "python.library.os.path#os.path.split",
+        "python.library.os.path#os.path.abspath"
+      ]
+    },
+    {
+      "question_id": "5137497-54",
+      "top10": [
+        "python.library.os#os.getcwd",
+        "python.library.os#os.listdir",
+        "python.library.os.path#os.path.dirname",
+        "python.library.os#os.chdir",
+        "python.library.os.path#os.path.normpath",
+        "python.library.os.path#os.path.relpath",
+        "python.library.os.path#os.path.split",
+        "python.library.os#os.scandir",
+        "python.library.os.path#os.path.join",
+        "python.library.os.path#os.path.abspath"
+      ]
+    },
+    {
+      "question_id": "12376863-62",
+      "top10": [
+        "pandas.reference.api.pandas.dataframe.max",
+        "pandas.reference.api.pandas.dataframe.fillna",
+        "pandas.reference.api.pandas.dataframe.min",
+        "pandas.reference.api.pandas.dataframe.idxmax",
+        "pandas.reference.api.pandas.core.groupby.groupby.max",
+        "pandas.reference.api.pandas.dataframe.apply",
+        "pandas.reference.api.pandas.core.groupby.groupby.min",
+        "pandas.reference.api.pandas.dataframe.astype",
+        "pandas.reference.api.pandas.dataframe.idxmin",
+        "pandas.reference.api.pandas.dataframe.notnull"
+      ]
+    },
+    {
+      "question_id": "8639973-88",
+      "top10": [
+        "matplotlib.axis_api#matplotlib.axis.Axis",
+        "matplotlib.figure_api#matplotlib.figure.Figure.gca",
+        "matplotlib.figure_api#matplotlib.figure.Figure.subplots",
+        "matplotlib.projections_api#matplotlib.projections.polar.PolarAxes.set_ylim",
+        "matplotlib._as_gen.matplotlib.axes.axes.set_ylim",
+        "matplotlib._as_gen.matplotlib.gridspec.gridspecbase#matplotlib.gridspec.GridSpecBase.subplots",
+        "matplotlib._as_gen.matplotlib.axis.xaxis.tick_top",
+        "matplotlib.figure_api#matplotlib.figure.FigureBase.gca",
+        "matplotlib.figure_api#matplotlib.figure.Figure.clf",
+        "matplotlib.figure_api#matplotlib.figure.Figure.add_subplot"
+      ]
+    },
+    {
+      "question_id": "17166601-53",
+      "top10": [
+        "python.library.functions#sum",
+        "torch.sparse#torch.sparse.sum",
+        "pandas.reference.api.pandas.dataframe.apply",
+        "pandas.reference.api.pandas.dataframe.sum",
+        "numpy.reference.generated.numpy.ndarray.sum",
+        "pandas.reference.api.pandas.core.groupby.groupby.sum",
+        "numpy.reference.generated.numpy.matrix.sum",
+        "pandas.reference.api.pandas.core.groupby.groupby.apply",
+        "pandas.reference.api.pandas.dataframe.cumsum",
+        "pandas.reference.api.pandas.dataframe.groupby"
+      ]
+    },
+    {
+      "question_id": "17166601-28",
+      "top10": [
+        "pandas.reference.api.pandas.core.groupby.groupby.sum",
+        "pandas.reference.api.pandas.dataframe.sum",
+        "torch.sparse#torch.sparse.sum",
+        "numpy.reference.generated.numpy.ndarray.sum",
+        "python.library.functions#sum",
+        "numpy.reference.generated.numpy.sum",
+        "numpy.reference.generated.numpy.matrix.sum",
+        "pandas.reference.api.pandas.dataframe.cumsum",
+        "pandas.reference.api.pandas.series.sum",
+        "torch.generated.torch.sum#torch.sum"
+      ]
+    }
+  ]
+}
