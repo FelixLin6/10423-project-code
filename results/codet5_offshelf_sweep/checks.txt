@@ -1,0 +1,10 @@
+['<s>', 'Create', 'Ġlist', 'Ġ`', 'in', 'stan'] | ['<s>', 'ĠCreate', 'Ġlist', 'Ġ`', 'in', 'stan']
+['<s>', 'T', 'aking', 'Ġthe', 'Ġresults', 'Ġof'] | ['<s>', 'ĠT', 'aking', 'Ġthe', 'Ġresults', 'Ġof']
+['<s>', 'tensor', 'flow', 'Ġaggregation', 'method', ':'] | ['<s>', 'Ġtensorflow', 'Ġaggregation', 'method', ':', 'ĠA']
+queries tokenized differently: 2879 / 2879
+docs (first 3000) tokenized differently: 3000 / 3000
+layer 3: truncated model vs final_LN(hidden[3]) max diff 0.00e+00
+layer 6: truncated model vs final_LN(hidden[6]) max diff 0.00e+00
+layer 11: truncated model vs final_LN(hidden[11]) max diff 0.00e+00
+layer 12 hidden[12] vs last_hidden_state: 0.0
+MPS vs CPU max abs diff: 1.29e-05 (values ~0.117)
