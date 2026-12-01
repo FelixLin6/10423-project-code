@@ -1,0 +1,104 @@
+{
+  "corpus": "python_manual_firstpara short descriptions (30755 docs); verify every oracle_man id maps; report 34003 vs 30755 reconciliation",
+  "generator": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "k": 5,
+  "doc_truncation_tokens": 200,
+  "doc_order": "rank order, best first; oracle row: annotation order, at most 5, no padding from retrieved docs",
+  "prompt": "Documentation:\n{doc1}\n...{doc5}\n\nWrite a Python snippet for: {nl}\n```python\n",
+  "prompt_A": "same prompt with the Documentation section omitted",
+  "decoding": {
+    "greedy": true,
+    "n": 1,
+    "max_new_tokens": 256,
+    "stop": "closing code fence"
+  },
+  "pass_at_1": {
+    "tests_file": "data/conala/unittest_docprompting_conala.json (from docprompting_data.zip, link in shuyanzhou/docprompting README); dict keyed by question_id with fields prompt, entry_point, test",
+    "n": 100,
+    "run": "code = unittest['prompt'] + completion; then unittest['test'] + 'check(' + entry_point + ')'; timeout 10 s; exception or timeout = fail",
+    "reference_impl": "dataset_helper/conala/execution_eval.py in the official repo (HF evaluate code_eval)"
+  },
+  "B": "Elasticsearch default BM25 on short-description file",
+  "C": {
+    "similarity": "cosine, unit-normalized",
+    "query_max_tokens": 64,
+    "doc_max_tokens": 128,
+    "model": "codesage/codesage-small-v2"
+  },
+  "oracle_empty": "prompt identical to A",
+  "train": {
+    "optimizer": "AdamW",
+    "lr": 2e-05,
+    "warmup": 0.1,
+    "batch_queries": 32,
+    "epochs": 5,
+    "checkpoint_every_epochs": 0.5,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "seed_order": "seed 0 first; others only if time remains",
+    "drop_queries_without_annotation": "both D and E; report count"
+  },
+  "pool": "dedup(top-20 BM25 + top-20 frozen C + all annotated docs), identical for D and E",
+  "D_loss": {
+    "type": "multi-positive InfoNCE",
+    "temperature": 0.05,
+    "positives": "all annotated docs in the pool",
+    "negatives": "all other pool docs; no in-batch negatives"
+  },
+  "E_loss": {
+    "type": "KL(p_T || p_theta)",
+    "tau_R": 0.05,
+    "u_i": "token-averaged log P(reference | single candidate doc)",
+    "tau_T_grid": "wide log-spaced grid bracketing observed score scale",
+    "tau_T_rule": "mean normalized entropy H/log(pool size) closest to 0.5 on training queries; frozen before training; report entropy quantiles and whether the value hits a grid edge",
+    "note": "KL direction differs from REPLUG"
+  },
+  "primary_comparison": "E minus D at final epoch (epoch 5), matched seeds; pair frozen before any test evaluation",
+  "sensitivity": [
+    "D selected by validation recall@10",
+    "E selected by validation reference log-likelihood (top-5 docs, 201 val queries)",
+    "each model under both rules; all four checkpoints get test recall and pass@1"
+  ],
+  "stats": {
+    "primary_contrast": "E-D on the 100 executable examples",
+    "report": [
+      "paired discordant counts",
+      "difference in percentage points",
+      "paired example bootstrap CI (10000 resamples), conditional on trained seeds",
+      "each seed and range across seeds"
+    ],
+    "H1_supported_if": "CI excludes 0 and gap >= 5 points",
+    "seed_resampling": "exploratory only"
+  },
+  "also_report": [
+    "oracle minus A",
+    "oracle-in-pool coverage before insertion",
+    "empty-oracle count",
+    "metric denominators",
+    "average retained prompt tokens and docs",
+    "compute"
+  ],
+  "optional_last": [
+    "deepseek-coder-6.7b transfer and reciprocal test",
+    "five-document scoring ablation for E",
+    "k=1 generation diagnostic"
+  ],
+  "run_order": [
+    "00 data+settings",
+    "01 harness (test on oracle row)",
+    "02 baselines A,B,oracle,C (+ train-query pools)",
+    "03 utility scores",
+    "04 train D",
+    "05 train E",
+    "06 evaluate+stats, fill Table 3"
+  ],
+  "doc_truncation_tokenizer": "Qwen/Qwen2.5-Coder-1.5B-Instruct tokenizer",
+  "prompt_variants": {
+    "plain": "used for BLEU on 543 test examples and for utility scoring: as in 'prompt'",
+    "header": "used for pass@1 on the 100 executable examples: same Documentation section, then 'Complete this Python function:\\n```python\\n{unittest.prompt}' and the model writes the function body; the header comes from the test file; identical for all groups"
+  },
+  "hardware": "Google Colab options seen: CPU, G4, A100, L4, T4, v6e-1 TPU, v5e-1 TPU (H100 unavailable). Prefer L4 (24 GB) or A100 for utility scoring and training; T4 is the fallback; CPU for BM25/stats."
+}
