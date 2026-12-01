@@ -14,9 +14,11 @@
   },
   "pass_at_1": {
     "tests_file": "data/conala/unittest_docprompting_conala.json (from docprompting_data.zip, link in shuyanzhou/docprompting README); dict keyed by question_id with fields prompt, entry_point, test",
-    "n": 100,
+    "n": 96,
     "run": "code = unittest['prompt'] + completion; then unittest['test'] + 'check(' + entry_point + ')'; timeout 10 s; exception or timeout = fail",
-    "reference_impl": "dataset_helper/conala/execution_eval.py in the official repo (HF evaluate code_eval)"
+    "reference_impl": "dataset_helper/conala/execution_eval.py in the official repo (HF evaluate code_eval)",
+    "timeout_s": 10,
+    "note": "notebook 00 found 96 unit tests in the released file, not 100; all are test questions"
   },
   "B": "Elasticsearch default BM25 on short-description file",
   "C": {
@@ -100,5 +102,6 @@
     "plain": "used for BLEU on 543 test examples and for utility scoring: as in 'prompt'",
     "header": "used for pass@1 on the 100 executable examples: same Documentation section, then 'Complete this Python function:\\n```python\\n{unittest.prompt}' and the model writes the function body; the header comes from the test file; identical for all groups"
   },
-  "hardware": "Google Colab options seen: CPU, G4, A100, L4, T4, v6e-1 TPU, v5e-1 TPU (H100 unavailable). Prefer L4 (24 GB) or A100 for utility scoring and training; T4 is the fallback; CPU for BM25/stats."
+  "hardware": "Google Colab options seen: CPU, G4, A100, L4, T4, v6e-1 TPU, v5e-1 TPU (H100 unavailable). Prefer L4 (24 GB) or A100 for utility scoring and training; T4 is the fallback; CPU for BM25/stats.",
+  "doc_name_prefix": false
 }
